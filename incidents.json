@@ -1,0 +1,3080 @@
+[
+ {
+  "id": "2008-sanlu-melamine",
+  "date": "2008-09-11",
+  "title": "三鹿婴幼儿奶粉三聚氰胺事件",
+  "brands": [
+   "三鹿"
+  ],
+  "category": "乳制品",
+  "region": "河北石家庄（全国）",
+  "summary": "三鹿集团婴幼儿奶粉被查出添加化工原料三聚氰胺，导致大量婴儿患肾结石。卫生部通报截至2009年2月1日累计报告患儿近29.6万人，约5.3万人住院；卫生部确认6名婴儿可能因此死亡。三鹿高层曾隐瞒问题，事件重创国产奶业。",
+  "harm": "约29.6万名患儿，约5.3万人住院，6名婴儿可能死亡",
+  "outcome": "田文华被判无期徒刑，三鹿集团被判罚金4937万余元；张玉军、耿金平被判死刑；质检总局局长李长江引咎辞职；三鹿破产",
+  "sources": [
+   {
+    "title": "维基百科：2008年中国奶制品污染事件",
+    "url": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%A5%B6%E5%88%B6%E5%93%81%E6%B1%A1%E6%9F%93%E4%BA%8B%E4%BB%B6"
+   },
+   {
+    "title": "Xinhua: Ministry: 6 infants possibly died of tainted milk powder (archived)",
+    "url": "https://web.archive.org/web/20090428022513/http://news.xinhuanet.com/english/2008-12/01/content_10441344.htm"
+   }
+  ]
+ },
+ {
+  "id": "2008-melamine-22-firms",
+  "date": "2008-09-16",
+  "title": "质检总局通报22家企业69批次婴幼儿奶粉检出三聚氰胺",
+  "brands": [
+   "三鹿",
+   "伊利",
+   "蒙牛",
+   "雅士利",
+   "圣元",
+   "光明"
+  ],
+  "category": "乳制品",
+  "region": "全国",
+  "summary": "国家质检总局公布婴幼儿配方奶粉三聚氰胺专项检查阶段性结果：22家企业69批次产品检出三聚氰胺，除三鹿外还包括伊利、蒙牛、雅士利、圣元、江西光明英雄乳业等，相关产品被要求立即下架。",
+  "harm": "69批次产品",
+  "outcome": "涉事批次下架召回",
+  "sources": [
+   {
+    "title": "央视网：质检总局公布婴幼儿配方奶粉三聚氰胺专项检查阶段性结果（存档）",
+    "url": "https://web.archive.org/web/20080920102200/http://news.cctv.com/china/20080916/107375.shtml"
+   },
+   {
+    "title": "维基百科：2008年中国奶制品污染事件",
+    "url": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%A5%B6%E5%88%B6%E5%93%81%E6%B1%A1%E6%9F%93%E4%BA%8B%E4%BB%B6"
+   }
+  ]
+ },
+ {
+  "id": "2008-mengniu-melamine-liquid",
+  "date": "2008-09-18",
+  "title": "蒙牛液态奶11批次检出三聚氰胺",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "乳制品",
+  "region": "内蒙古（全国）",
+  "summary": "质检总局全国液态奶三聚氰胺专项检查：抽检蒙牛产品121批次，其中11批次检出三聚氰胺，检出值每公斤0.8–7毫克；此前蒙牛婴幼儿奶粉亦被检出。9月19日质检总局撤销蒙牛液态奶“中国名牌”称号，蒙牛港股复牌后单日暴跌约六成。",
+  "harm": "11批次液态奶",
+  "outcome": "问题批次召回下架；撤销“中国名牌”称号；蒙牛公开道歉",
+  "sources": [
+   {
+    "title": "中新网：全国液态奶三聚氰胺专项监督检查结果公布",
+    "url": "http://www.chinanews.com.cn/gn/news/2008/09-18/1386778.shtml"
+   },
+   {
+    "title": "维基百科：蒙牛集团·争议事件",
+    "url": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%9B%E9%9B%86%E5%9B%A2"
+   }
+  ]
+ },
+ {
+  "id": "2008-yili-melamine-liquid",
+  "date": "2008-09-18",
+  "title": "伊利液态奶7批次检出三聚氰胺",
+  "brands": [
+   "伊利"
+  ],
+  "category": "乳制品",
+  "region": "内蒙古（全国）",
+  "summary": "质检总局液态奶专项检查：抽检伊利产品81批次，7批次检出三聚氰胺，检出值每公斤0.7–8.4毫克；伊利儿童配方乳粉此前亦检出。9月17日伊利发表致歉声明，9月19日其液态奶被撤销“中国名牌”称号。",
+  "harm": "7批次液态奶",
+  "outcome": "问题批次召回下架；撤销“中国名牌”称号；伊利致歉",
+  "sources": [
+   {
+    "title": "中新网：全国液态奶三聚氰胺专项监督检查结果公布",
+    "url": "http://www.chinanews.com.cn/gn/news/2008/09-18/1386778.shtml"
+   },
+   {
+    "title": "维基百科：伊利集团·争议事件",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E5%88%A9%E9%9B%86%E5%9B%A2"
+   }
+  ]
+ },
+ {
+  "id": "2008-yili-melamine-overseas",
+  "date": "2008-09-19",
+  "title": "伊利产品在香港、新加坡检出三聚氰胺遭回收",
+  "brands": [
+   "伊利"
+  ],
+  "category": "乳制品",
+  "region": "香港、新加坡（产自内蒙古）",
+  "summary": "三聚氰胺事件期间，香港对伊利乳制品追加检测后宣布回收全部伊利产品；新加坡农粮兽医局在伊利牌酸奶雪条中检出三聚氰胺，下令下架销毁，并暂停中国乳制品进口。",
+  "harm": "",
+  "outcome": "香港回收全部伊利乳制品；新加坡下架销毁",
+  "sources": [
+   {
+    "title": "SCMP: HK recalls all dairy products made by Yili",
+    "url": "https://www.scmp.com/article/653198/hk-recalls-all-dairy-products-made-yili"
+   },
+   {
+    "title": "维基百科：2008年中国奶制品污染事件",
+    "url": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%A5%B6%E5%88%B6%E5%93%81%E6%B1%A1%E6%9F%93%E4%BA%8B%E4%BB%B6"
+   }
+  ]
+ },
+ {
+  "id": "2008-hanwei-melamine-eggs",
+  "date": "2008-10",
+  "title": "大连韩伟鸡蛋检出三聚氰胺",
+  "brands": [
+   "韩伟"
+  ],
+  "category": "蛋类",
+  "region": "辽宁大连",
+  "summary": "2008年10月，大连韩伟集团生产的部分鸡蛋产品被香港检出三聚氰胺，追查显示源于饲料添加，警方随后拘留相关嫌疑人。",
+  "harm": "",
+  "outcome": "涉事产品召回；嫌疑人被拘",
+  "sources": [
+   {
+    "title": "Reuters: China detains suspect in melamine eggs case",
+    "url": "https://www.reuters.com/article/us-china-melamine/china-detains-suspect-in-melamine-eggs-case-idUSTRE4A424F20081105"
+   },
+   {
+    "title": "Wikipedia: Food safety incidents in China",
+    "url": "https://en.wikipedia.org/wiki/Food_safety_incidents_in_China"
+   }
+  ]
+ },
+ {
+  "id": "2009-mengniu-telunsu-omp",
+  "date": "2009-02-02",
+  "title": "蒙牛特仑苏OMP牛奶被质检总局叫停添加",
+  "brands": [
+   "蒙牛",
+   "特仑苏"
+  ],
+  "category": "乳制品",
+  "region": "内蒙古",
+  "summary": "质检总局发函要求内蒙古质监局责令蒙牛停止在特仑苏中添加OMP（造骨牛奶蛋白）及IGF-1物质。卫生部组织专家研讨认为现有产品无健康危害，但指出蒙牛进口并使用OMP未事先申请批准、擅自夸大宣传产品功能，违反《食品卫生法》。",
+  "harm": "",
+  "outcome": "责令停止添加OMP；卫生部认定未经批准使用、夸大宣传",
+  "sources": [
+   {
+    "title": "财新：蒙牛特仑苏OMP奶遭国家禁令",
+    "url": "https://companies.caixin.com/2009-02-11/100051970.html"
+   },
+   {
+    "title": "维基百科：蒙牛集团·特仑苏OMP添加剂事件",
+    "url": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%9B%E9%9B%86%E5%9B%A2"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "公关诋毁纠纷，非产品安全问题",
+  "id": "2010-mengniu-smear-yili",
+  "date": "2010-10-20",
+  "title": "蒙牛员工雇公关公司诋毁伊利QQ星被捕",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "其他",
+  "region": "内蒙古呼和浩特、北京",
+  "summary": "呼和浩特警方查明，蒙牛“未来星”儿童奶产品经理安勇与北京博思智奇公关公司策划网络攻击，散布伊利QQ星儿童奶含深海鱼油致性早熟等言论，耗资约28万元。安勇等4人以涉嫌损害商业信誉、商品声誉罪被批捕，蒙牛称系个人行为并致歉。",
+  "harm": "",
+  "outcome": "安勇、赵宁、郝历平、马野被批捕；蒙牛将安勇除名并道歉",
+  "sources": [
+   {
+    "title": "BBC中文：蒙牛就诽谤事件道歉但坚称不知情",
+    "url": "https://www.bbc.com/zhongwen/simp/business/2010/10/101022_china_dairy_smear"
+   },
+   {
+    "title": "中国法院网：蒙牛“陷害门”事件揭秘",
+    "url": "https://www.chinacourt.cn/article/detail/2010/10/id/432188.shtml"
+   }
+  ]
+ },
+ {
+  "dedup_id": "2011-yulin-mengniu-school-milk",
+  "id": "2011-mengniu-yulin-school-milk",
+  "date": "2011-04-22",
+  "title": "陕西榆林251名小学生饮蒙牛学生奶后集体不适",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "乳制品",
+  "region": "陕西榆林",
+  "summary": "榆林市榆阳区鱼河镇251名小学生饮用蒙牛学生奶后出现腹痛、呕吐等症状，分送三家医院救治，医院初步诊断为细菌性食物中毒。当地政府随后通报抽检牛奶指标不超标、未检出致病菌，未说明不适原因，引发舆论质疑。",
+  "harm": "251名学生送医",
+  "outcome": "当地通报抽检未超标，原因未公开说明",
+  "sources": [
+   {
+    "title": "新华网：陕西榆林251名小学生因喝蒙牛学生奶集体中毒（存档）",
+    "url": "https://web.archive.org/web/20110426002631/http://news.xinhuanet.com/fortune/2011-04/23/c_121338767.htm"
+   },
+   {
+    "title": "经济观察网：“学生奶”声名狼藉乃“命中注定”",
+    "url": "http://www.eeo.com.cn/observer/shelun/2011/04/28/200034.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2011-mengniu-icecream-gd",
+  "date": "2011-11-07",
+  "title": "蒙牛“随变”雪糕广东抽检菌落总数、大肠菌群超标",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "乳制品",
+  "region": "广东",
+  "summary": "广东省工商局第三季度流通环节雪糕抽查，100批次中12批次不合格；蒙牛“随变”榛子巧克力雪糕菌落总数、大肠菌群两项超标，是唯一被查出不合格的知名品牌，问题产品被下架封存。",
+  "harm": "",
+  "outcome": "下架封存，经营企业被查处",
+  "sources": [
+   {
+    "title": "央视网（人民日报）：查出蒙牛雪糕细菌超标 知名品牌中唯一“中招”",
+    "url": "http://jingji.cntv.cn/20111109/103746.shtml"
+   },
+   {
+    "title": "第一财经：蒙牛安全事故频发 近年问题牛奶大盘点",
+    "url": "https://www.yicai.com/news/1305431.html"
+   }
+  ]
+ },
+ {
+  "id": "2011-mengniu-aflatoxin-m1",
+  "date": "2011-12-24",
+  "title": "蒙牛眉山纯牛奶黄曲霉毒素M1超标140%",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "乳制品",
+  "region": "四川眉山",
+  "summary": "国家质检总局液体乳抽查发现蒙牛乳业（眉山）有限公司一批次250ml纯牛奶黄曲霉毒素M1超标140%。蒙牛致歉并称问题批次已封存销毁，后承认原因是当地个别奶牛养殖场饲料发霉变质。",
+  "harm": "",
+  "outcome": "问题批次封存销毁；眉山质监局下发整改通知并立案",
+  "sources": [
+   {
+    "title": "质检总局：液体乳产品质量国家监督抽查结果（存档）",
+    "url": "https://web.archive.org/web/20120208054251/http://cpzljds.aqsiq.gov.cn/cpzlbgt/zxgg/201112/t20111224_205617.htm"
+   },
+   {
+    "title": "财新：蒙牛正式承认饲料问题导致牛奶含致癌物质",
+    "url": "https://companies.caixin.com/m/2011-12-28/100343486.html"
+   }
+  ]
+ },
+ {
+  "id": "2012-mengniu-icecream-oem-report",
+  "date": "2012-06",
+  "title": "大学生实习报告曝蒙牛冰淇淋代工厂卫生脏乱",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "乳制品",
+  "region": "未公开（蒙牛冰淇淋代工厂）",
+  "summary": "一名大学生在蒙牛冰淇淋代工厂实习后发表报告，批评工厂卫生和劳动条件，相关内容在网上传播后被删除，引发对蒙牛冷饮品控的质疑。",
+  "harm": "",
+  "outcome": "网文遭删除；无公开处罚记录",
+  "sources": [
+   {
+    "title": "France 24 Observers: Chinese dairy giant stands accused of selling spoiled ice cream",
+    "url": "https://observers.france24.com/en/20120620-chinese-dairy-giant-accused-selling-spoiled-ice-cream-mengniu-milk-scandal-student-internship-internet-censored"
+   },
+   {
+    "title": "央视网：蒙牛冰激凌代工厂被曝脏乱差 近期质量问题盘点",
+    "url": "http://jingji.cntv.cn/2012/06/21/ARTI1340246520398459_4.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2012-mengniu-altered-dates",
+  "date": "2012-08-20",
+  "title": "5000箱临期蒙牛纯牛奶被篡改生产日期销售",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "过期变质",
+  "region": "浙江金华浦江、义乌",
+  "summary": "浦江县工商局查获被篡改生产日期的蒙牛纯牛奶。经查，蒙牛驻义乌城市经理王孙富从蒙牛员工处以半价购入5000箱2011年12月生产的临期奶，涂改日期为2012年5–6月后按正价销往浦江、义乌。",
+  "harm": "5000箱",
+  "outcome": "工商局责令蒙牛追回问题批次，销售商停售",
+  "sources": [
+   {
+    "title": "中新网：5000箱产品日期遭改 工商责令整改蒙牛避谈赔偿",
+    "url": "https://www.chinanews.com/cj/2012/08-23/4129606.shtml"
+   },
+   {
+    "title": "中证网：蒙牛改期牛奶流通揭秘",
+    "url": "https://cs.com.cn/ssgs/gsxw/201208/t20120827_3480585.html"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "环保辐射安全许可，非食品质量",
+  "id": "2013-mengniu-beijing-radiation-permit",
+  "date": "2013-02-06",
+  "title": "蒙牛北京工厂检测仪含放射源无证被责令改正",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "其他",
+  "region": "北京通州",
+  "summary": "北京市环保局检查发现蒙牛乳业（北京）有限责任公司化验室一台含Ni-63放射源的气相色谱仪，企业未取得辐射安全许可证，违反《放射性同位素与射线装置安全和防护条例》，被责令停止违法行为并限期办理手续。",
+  "harm": "",
+  "outcome": "责令改正",
+  "sources": [
+   {
+    "title": "北京市环保局：责令蒙牛乳业（北京）有限责任公司改正违法行为决定书",
+    "url": "https://sthjj.beijing.gov.cn/bjhrb/index/xxgk69/sthjlyzwg/jczf/1704336/index.html"
+   }
+  ]
+ },
+ {
+  "id": "2015-cfda-mengniu-yili-icecream",
+  "date": "2015-09-01",
+  "title": "食药监总局通报蒙牛、伊利冷饮抽检不合格",
+  "brands": [
+   "蒙牛",
+   "伊利"
+  ],
+  "category": "乳制品",
+  "region": "河南焦作、内蒙古乌兰察布、山东济南",
+  "summary": "国家食药监总局公布2–6月抽检结果，冷冻饮品15批次不合格：蒙牛（焦作工厂）香草口味冰淇淋蛋白质不达标，蒙牛（乌兰察布）冰糖味棒冰和济南伊利乳业红枣牛奶味雪糕大肠菌群超标。",
+  "harm": "蒙牛2批次、伊利1批次",
+  "outcome": "责令下架、召回，地方监管部门调查处理",
+  "sources": [
+   {
+    "title": "新华网：国家食药监总局:65批次食品不合格 含蒙牛等企业",
+    "url": "http://www.xinhuanet.com/politics/2015-09/02/c_128188909.htm"
+   },
+   {
+    "title": "红网：蒙牛、伊利部分产品入列不合格冷冻饮品样品",
+    "url": "https://moment.rednet.cn/rednetcms/news/20150901/225336.html"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "安全生产（氨气报警器），非食品质量",
+  "id": "2017-xinjiang-mengniu-ammonia-alarm",
+  "date": "2017-04-24",
+  "title": "新疆蒙牛擅自关闭氨气泄漏报警系统被罚",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "其他",
+  "region": "新疆乌鲁木齐",
+  "summary": "新疆自治区安监局检查发现新疆蒙牛乳业有限公司冰淇淋车间12台氨气监测报警仪被拆除，制冷车间报警控制器擅自关闭，泄漏报警器、通风联锁失控，违反《安全生产法》。",
+  "harm": "",
+  "outcome": "责令限期改正并罚款2.5万元",
+  "sources": [
+   {
+    "title": "新疆应急管理厅：（新）安监罚〔2018〕7号处罚公示",
+    "url": "https://yjgl.xinjiang.gov.cn/xjyjgl/xzcfgsxx/201805/2529a135a5614a5e97dc74540690e0ec.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2018-oushi-mengniu-gmp-defects",
+  "date": "2018-01-16",
+  "title": "食药监总局通报欧世蒙牛婴幼儿奶粉工厂体系检查缺陷",
+  "brands": [
+   "蒙牛",
+   "欧世蒙牛"
+  ],
+  "category": "乳制品",
+  "region": "内蒙古",
+  "summary": "食药监总局对内蒙古欧世蒙牛乳制品有限责任公司开展食品安全生产规范体系检查，发现清洁作业区墙面脱粉、锈蚀，未按计划对操作人员做体表微生物检查，检验人员无培训记录、记录造假疑点，关键工序信息未上传追溯系统等缺陷。",
+  "harm": "",
+  "outcome": "责令整改并由内蒙古食药监局验收",
+  "sources": [
+   {
+    "title": "新浪财经转载：总局办公厅关于内蒙古欧世蒙牛乳制品有限责任公司食品安全生产规范体系检查情况的函",
+    "url": "http://finance.sina.com.cn/roll/2018-01-19/doc-ifyquixe4784593.shtml"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "经销商涉传销，处罚未涉及蒙牛产品",
+  "id": "2019-mengniu-manran-mlm-fine",
+  "date": "2019-03-22",
+  "title": "蒙牛慢燃奶昔经销商涉网络传销被罚4300万元",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "其他",
+  "region": "湖北京山",
+  "summary": "蒙牛慢燃纤维奶昔微商渠道独家经销商北京优选千通公司在经销该产品时被湖北京山县工商局认定涉网络传销，处以4300万元罚款；处罚未涉及蒙牛本身，引发对蒙牛社交零售渠道的质疑。",
+  "harm": "",
+  "outcome": "经销商被罚4300万元",
+  "sources": [
+   {
+    "title": "新商业头条：蒙牛微商 萧墙内外多隐忧",
+    "url": "http://www.nbtt319.com/detail-1033.html"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "选秀倒奶舆论事件，非产品安全",
+  "id": "2021-mengniu-milk-dumping",
+  "date": "2021-05-04",
+  "title": "《青春有你3》倒奶事件，蒙牛被批浪费食物",
+  "brands": [
+   "蒙牛",
+   "真果粒"
+  ],
+  "category": "其他",
+  "region": "全国",
+  "summary": "选秀节目《青春有你3》将投票二维码印在赞助商蒙牛真果粒瓶盖内，粉丝大量购奶取盖后倒掉牛奶，视频引发舆论哗然。新华社等官媒批评，北京市广电局责令节目暂停录制。蒙牛5月7日致歉并公布退货方案。",
+  "harm": "",
+  "outcome": "节目暂停录制；蒙牛致歉并推出退货方案",
+  "sources": [
+   {
+    "title": "新民网：蒙牛为《青春有你3》“倒奶视频”致歉（存档）",
+    "url": "https://web.archive.org/web/20210508020118/http://shanghai.xinmin.cn/xmsq/2021/05/07/31951486.html"
+   },
+   {
+    "title": "维基百科：蒙牛集团·涉嫌浪费食物",
+    "url": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%9B%E9%9B%86%E5%9B%A2"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "扩建工程未验收，非食品质量",
+  "id": "2022-mengniu-shengmu-fine",
+  "date": "2022-04-18",
+  "title": "蒙牛圣牧高科酸奶扩建工程未验收即投产被罚",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "其他",
+  "region": "内蒙古巴彦淖尔磴口",
+  "summary": "蒙牛全资子公司内蒙古蒙牛圣牧高科奶业有限公司的收奶中心项目和新增日产450吨有机常温酸奶扩建工程未组织竣工验收即擅自投入使用，被磴口县住建局行政处罚。",
+  "harm": "",
+  "outcome": "罚款约1.5万元",
+  "sources": [
+   {
+    "title": "博望财经：蒙牛子公司日产450吨酸奶工程未验收投入使用，被罚1.5万",
+    "url": "http://www.bowangcaijing.cn/first/19539.html"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "经销门店虚假宣传，非产品安全",
+  "id": "2023-mengniu-goatmilk-false-ad-retail",
+  "date": "2023",
+  "title": "经销门店虚假宣传蒙牛羊奶粉“治糖尿病”被罚",
+  "brands": [
+   "蒙牛"
+  ],
+  "category": "乳制品",
+  "region": "新疆阜康、江苏徐州",
+  "summary": "新疆阜康某食品店以组织老人听课、送礼品等方式宣传蒙牛羊奶粉可调血糖、治胃病等，被罚4万元；2025年江苏徐州某食品店宣称蒙牛悠瑞富硒高钙羊奶粉能提升免疫力、预防骨质疏松，被罚3万元。处罚对象为经销门店。",
+  "harm": "",
+  "outcome": "阜康门店罚款4万元（2023年案）；徐州门店罚款3万元（2025年）",
+  "sources": [
+   {
+    "title": "人民网新疆：新疆市场监管局公布部分不正当竞争典型案例",
+    "url": "http://xj.people.com.cn/n2/2024/0418/c394722-40815357.html"
+   },
+   {
+    "title": "江苏省市场监管局：2025“守护消费”铁拳行动典型案例（第一批）",
+    "url": "https://scjgj.jiangsu.gov.cn/art/2025/6/11/art_70154_11580700.html"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "被他人冒用名义招商，非蒙牛产品问题",
+  "id": "2023-mengzhiyou-fake-mengniu-agent",
+  "date": "2023-12",
+  "title": "武汉公司冒用“蒙牛”名义招商虚假宣传被罚50万",
+  "brands": [
+   "蒙牛（被冒用）",
+   "友芝友"
+  ],
+  "category": "饮料",
+  "region": "湖北武汉",
+  "summary": "蒙芝友乳业（武汉）有限公司在招商中展示“蒙牛集团荣誉成员”“蒙牛友芝友U美全国服务中心”等标识与物料，并未经授权使用相关商标，被认定虚假宣传及商标侵权。",
+  "harm": "",
+  "outcome": "罚款50万元，责令停止违法行为",
+  "sources": [
+   {
+    "title": "武汉市洪山区市场监管局行政处罚决定书",
+    "url": "https://www.hongshan.gov.cn/xxgk/jbxxgk/shgysy/scjgxx/fbzdjzzfxx/202405/t20240508_2398231.shtml"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "宣传数据争议，非产品安全",
+  "id": "2025-mengniu-188-height-claims",
+  "date": "2025-11-22",
+  "title": "蒙牛“一米八八”儿童奶粉被指篡改数据宣传长高",
+  "brands": [
+   "蒙牛",
+   "一米八八"
+  ],
+  "category": "乳制品",
+  "region": "全国（线上）",
+  "summary": "中新网调查：蒙牛一米八八儿童成长配方奶粉直播间暗示饮用可长高，详情页称“身高差距达30%”，引用的中国学生营养与健康促进会表示报告中从无此表述；另有数据来自未公开动物实验。该产品属普通调制乳粉，不得宣称保健功能。",
+  "harm": "",
+  "outcome": "截至报道未见官方处罚结论；相关商标申请多次被驳回",
+  "sources": [
+   {
+    "title": "中新网：“增高奶粉”市场乱象调查：多家品牌涉嫌虚假宣传",
+    "url": "https://www.chinanews.com.cn/cj/2025/11-22/10520087.shtml"
+   },
+   {
+    "title": "腾讯新闻：蒙牛“一米八八”成心机商标典型",
+    "url": "https://news.qq.com/rain/a/20260812A06YNS00"
+   }
+  ]
+ },
+ {
+  "id": "2012-yili-mercury-formula",
+  "date": "2012-06-14",
+  "title": "伊利婴幼儿奶粉汞含量异常紧急召回",
+  "brands": [
+   "伊利"
+  ],
+  "category": "乳制品",
+  "region": "内蒙古（全国）",
+  "summary": "国家食品安全风险监测发现伊利全优2、3、4段乳粉汞含量异常。内蒙古质监局检测40批次中2批次汞含量为0.034和0.045mg/kg。质检总局抽检715个样品仅伊利异常。伊利召回2011年11月至2012年5月生产的相关产品。",
+  "harm": "",
+  "outcome": "召回全优2、3、4段乳粉",
+  "sources": [
+   {
+    "title": "财新：伊利召回汞含量异常奶粉",
+    "url": "https://china.caixin.com/2012-06-14/100400955.html"
+   },
+   {
+    "title": "BBC中文：中国官方证实伊利奶粉汞含量异常",
+    "url": "https://www.bbc.com/zhongwen/trad/rolling_news/2012/06/120615_rolling_china_milk_powder"
+   }
+  ]
+ },
+ {
+  "id": "2018-tianjin-yili-gmp-defect",
+  "date": "2018-06-07",
+  "title": "市场监管总局函告天津伊利婴幼儿奶粉工厂存在缺陷",
+  "brands": [
+   "伊利"
+  ],
+  "category": "乳制品",
+  "region": "天津",
+  "summary": "市场监管总局对天津伊利乳业有限责任公司开展婴幼儿配方乳粉生产规范体系检查，发现一台生化培养箱未按测试证书偏差进行温度纠偏，实际温度比规定值低0.3℃，不符合GB 23790要求，食品安全管理制度落实存在缺陷。",
+  "harm": "",
+  "outcome": "责令整改，天津市场监管委验收",
+  "sources": [
+   {
+    "title": "市场监管总局办公厅关于天津伊利乳业有限责任公司食品安全生产规范体系检查情况的函",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_d0878db7d44844fb9b1cad959c17c3d6.html"
+   },
+   {
+    "title": "凤凰网（21世纪经济报道）：市场监管总局：伊利、贝因美等5个品牌乳企生产存缺陷",
+    "url": "https://finance.ifeng.com/c/7dmPQGKkvYG"
+   }
+  ]
+ },
+ {
+  "id": "2018-dorbod-yili-gmp-defect",
+  "date": "2018-06-15",
+  "title": "市场监管总局函告杜尔伯特伊利奶粉工厂记录缺陷",
+  "brands": [
+   "伊利"
+  ],
+  "category": "乳制品",
+  "region": "黑龙江大庆杜尔伯特",
+  "summary": "市场监管总局检查杜尔伯特伊利乳业有限责任公司发现，较大婴儿配方奶粉基粉生产批记录中，干燥工段流化床进风温度等参数应每小时监测，但记录只到次日9:00而生产持续至10:40，不符合GB 23790记录管理要求。",
+  "harm": "",
+  "outcome": "责令整改，黑龙江省食药监局验收",
+  "sources": [
+   {
+    "title": "市场监管总局办公厅关于杜尔伯特伊利乳业有限责任公司食品安全生产规范体系检查情况的函",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_b629695142d54e438f59a4f977853566.html"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "跨省抓捕争议，非产品安全",
+  "id": "2018-yili-liu-chengkun-case",
+  "date": "2018-04-26",
+  "title": "作者刘成昆因小说影射伊利遭跨省抓捕",
+  "brands": [
+   "伊利"
+  ],
+  "category": "其他",
+  "region": "内蒙古呼和浩特",
+  "summary": "自媒体人刘成昆发布影射伊利高层的连载小说《出乌兰记》，伊利及董事长潘刚报案后，呼和浩特警方跨省抓捕刘成昆、邹光祥。此举引发舆论质疑和对伊利产品的抵制；2018年10月两人以寻衅滋事罪分别被判8个月和1年，无国界记者组织呼吁放人。",
+  "harm": "",
+  "outcome": "刘成昆、邹光祥以寻衅滋事罪获刑",
+  "sources": [
+   {
+    "title": "维基百科：伊利集团·2018年谣言案",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E5%88%A9%E9%9B%86%E5%9B%A2"
+   },
+   {
+    "title": "美国之音：伊利集团怎么了？",
+    "url": "https://www.voachinese.com/a/china-biggest-dairy-company-20180509/4387116.html"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "研究宣传质疑，未见官方处罚",
+  "id": "2021-yili-qqxing-dha-study",
+  "date": "2021-04-25",
+  "title": "母婴博主质疑伊利QQ星“原生DHA”研究宣传",
+  "brands": [
+   "伊利",
+   "QQ星"
+  ],
+  "category": "乳制品",
+  "region": "全国",
+  "summary": "拥有近200万粉丝的母婴博主陈小舒公开质疑伊利QQ星原生DHA纯牛奶的随机对照试验报告不严谨，称“改善记忆力”宣传存疑并拒接其广告；红星资本局多次求证伊利未获回复。",
+  "harm": "",
+  "outcome": "未见官方处罚",
+  "sources": [
+   {
+    "title": "凤凰网（红星资本局）：母婴大V质疑“原生DHA”争议背后",
+    "url": "https://finance.ifeng.com/c/865BWHlCS8y"
+   }
+  ]
+ },
+ {
+  "brand_stat": false,
+  "brand_note": "包装虚假广告（经销商被罚），非产品安全",
+  "id": "2021-yili-zhennong-false-ad",
+  "date": "2021-05-25",
+  "title": "伊利臻浓牛奶包装宣传被认定虚假广告",
+  "brands": [
+   "伊利",
+   "臻浓"
+  ],
+  "category": "乳制品",
+  "region": "河南平顶山",
+  "summary": "伊利臻浓牛奶外包装印有“蛋白质含量比调制乳国家标准最低要求多39%”，无法提供检测证明及依据，平顶山市市场监管局认定为虚假广告；因外箱由经销商设计制作，处罚对象为经销商优胜商贸公司，而该产品仍在多个电商平台销售。",
+  "harm": "",
+  "outcome": "经销商被罚49998元（平市监处字〔2021〕25号）",
+  "sources": [
+   {
+    "title": "壹米财经（中国网）：伊利臻浓牛奶广告涉虚假宣传经销商“背锅”遭处罚",
+    "url": "https://www.caijingym.com/gupiao/59800.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-yili-jinlingguan-hk-recall",
+  "date": "2026-06-03",
+  "title": "香港预防性召回一批“金领冠”幼儿奶粉，伊利称与其无关",
+  "brands": [
+   "伊利",
+   "金领冠"
+  ],
+  "category": "乳制品",
+  "region": "香港（原产地内蒙古）",
+  "summary": "香港食物安全中心通报，一批原产内蒙古、由香港金泽商贸进口的“金领冠珍护铂金阶段3”幼儿成长配方奶粉检出可能含蜡样芽孢杆菌耐热毒素，启动预防性召回，同批召回还涉及雀巢能恩、惠氏、爱他美；伊利客服称公司产品与事件无关、该批次未在内地销售。",
+  "harm": "",
+  "outcome": "香港预防性召回",
+  "sources": [
+   {
+    "title": "新浪财经（中国新闻网）：伊利回应“金领冠港版奶粉被召回”",
+    "url": "https://finance.sina.com.cn/wm/2026-06-03/doc-iniachns4172426.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2026-xianghuangqi-yili-store-expired",
+  "date": "2026-08-31",
+  "title": "镶黄旗伊利雪糕直销店销售过期雪糕被罚",
+  "brands": [
+   "伊利"
+  ],
+  "category": "过期变质",
+  "region": "内蒙古锡林郭勒盟镶黄旗",
+  "summary": "镶黄旗市场监管局检查“镶黄旗伊利雪糕直销店”，在冰柜内发现伊利甄稀冰淇淋、伊利苦咖啡雪糕等十余种待售过期冷饮，违反《食品安全法》第三十四条，依法扣押并处罚。处罚对象为该门店经营者。",
+  "harm": "",
+  "outcome": "扣押过期产品，依法行政处罚",
+  "sources": [
+   {
+    "title": "镶黄旗人民政府：镶黄旗伊利雪糕直销店销售过期雪糕案公示",
+    "url": "https://www.nmxhq.gov.cn/nmxhq/ywdt/tzgg/2026092316161454021/index.html"
+   }
+  ]
+ },
+ {
+  "id": "2008-tianyang-dumplings-japan",
+  "date": "2008-01-30",
+  "title": "天洋食品冷冻饺子在日本致农药中毒",
+  "brands": [
+   "天洋食品"
+  ],
+  "category": "农药兽药",
+  "region": "河北石家庄（出口日本）",
+  "summary": "河北天洋食品厂出口日本的冷冻饺子被检出有机磷农药甲胺磷，日本多人食用后中毒，引发中日食品安全争端。中国监管部门2008年2月称属人为投毒（sabotage）事件，而非生产环节农药残留。",
+  "harm": "日本多人中毒",
+  "outcome": "产品召回；定性为人为投毒案",
+  "sources": [
+   {
+    "title": "新华网（英文）：State watchdogs: dumpling poisoning is case of sabotage（存档）",
+    "url": "https://web.archive.org/web/20110609234105/http://news.xinhuanet.com/english/2008-02/28/content_7684951.htm"
+   },
+   {
+    "title": "Wikipedia: Food safety incidents in China",
+    "url": "https://en.wikipedia.org/wiki/Food_safety_incidents_in_China"
+   }
+  ]
+ },
+ {
+  "id": "2010-hunan-dyed-green-beans",
+  "date": "2010-03",
+  "title": "湖南查获黄豆染色冒充青豆黑作坊",
+  "brands": [],
+  "category": "添加剂",
+  "region": "湖南",
+  "summary": "湖南警方捣毁多个地下作坊，这些作坊将干黄豆用化学添加剂浸泡染色，冒充青豆出售。",
+  "harm": "",
+  "outcome": "作坊被查封",
+  "sources": [
+   {
+    "title": "NOWnews：拿乾黃豆染泡成青豆出售（存档）",
+    "url": "https://web.archive.org/web/20131021180324/http://www.nownews.com/2010/03/28/91-2584916.htm"
+   },
+   {
+    "title": "Wikipedia: Food safety incidents in China",
+    "url": "https://en.wikipedia.org/wiki/Food_safety_incidents_in_China"
+   }
+  ]
+ },
+ {
+  "id": "2010-jinhao-camellia-oil-bap",
+  "date": "2010-08",
+  "title": "金浩茶油被曝苯并芘严重超标",
+  "brands": [
+   "金浩茶油"
+  ],
+  "category": "食用油",
+  "region": "湖南",
+  "summary": "湖南金浩茶油被检出致癌物苯并芘严重超标。湖南省质监局通报抽检合格，但样品由金浩自行送检，媒体质疑样品与问题产品不符，并指质检总局和湖南质监局早在2010年3月即获悉情况，经销商和消费者却不知情。",
+  "harm": "",
+  "outcome": "引发召回及监管信息公开争议",
+  "sources": [
+   {
+    "title": "维基百科：2010年8月（中国大陆大事记）",
+    "url": "https://zh.wikipedia.org/wiki/2010%E5%B9%B48%E6%9C%88"
+   }
+  ]
+ },
+ {
+  "id": "2010-synutra-precocious-puberty",
+  "date": "2010-08-09",
+  "title": "圣元奶粉被疑致婴儿性早熟",
+  "brands": [
+   "圣元"
+  ],
+  "category": "乳制品",
+  "region": "湖北武汉（多省）",
+  "summary": "武汉等地出现多例女婴性早熟病例，家长怀疑与圣元奶粉有关，山东、江西、广东、湖南等地亦有疑似病例报道。圣元否认，股价在纳斯达克暴跌27%。8月15日卫生部公布检测未发现产品激素含量异常。",
+  "harm": "多例疑似病例",
+  "outcome": "卫生部检测结论为激素含量未见异常",
+  "sources": [
+   {
+    "title": "维基百科：圣元奶粉怀疑性早熟事件",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%85%83%E5%A5%B6%E7%B2%89%E6%80%80%E7%96%91%E6%80%A7%E6%97%A9%E7%86%9F%E4%BA%8B%E4%BB%B6"
+   }
+  ]
+ },
+ {
+  "id": "2010-nanjing-crayfish-rhabdo",
+  "date": "2010-08",
+  "title": "南京多人食小龙虾后患横纹肌溶解症",
+  "brands": [],
+  "category": "其他",
+  "region": "江苏南京",
+  "summary": "南京市已知19名市民患横纹肌溶解症，6人仍住院，均有食用小龙虾史。当局称尚未查明发病与食用小龙虾之间的联系，也不清楚小龙虾是否被草酸、洗虾粉污染。",
+  "harm": "19人患病",
+  "outcome": "原因未明",
+  "sources": [
+   {
+    "title": "维基百科：2010年8月（中国大陆大事记）",
+    "url": "https://zh.wikipedia.org/wiki/2010%E5%B9%B48%E6%9C%88"
+   }
+  ]
+ },
+ {
+  "id": "2011-shuanghui-clenbuterol",
+  "date": "2011-03-15",
+  "title": "双汇瘦肉精事件",
+  "brands": [
+   "双汇"
+  ],
+  "category": "农药兽药",
+  "region": "河南焦作、济源",
+  "summary": "央视《每周质量报告》曝光河南孟州、沁阳、温县、获嘉部分养猪场在饲料中添加违禁瘦肉精，逃过尿检后生猪流入双汇子公司济源双汇。双汇承认并致歉，召回产品、免职济源厂高管，股价跌停；国务院多部门联合调查组进驻河南。",
+  "harm": "济源抽检46个样品中6个检出瘦肉精；双汇直接损失3000多万元",
+  "outcome": "河南59案114人审结，113人获刑；济源双汇停产整顿",
+  "sources": [
+   {
+    "title": "维基百科：双汇瘦肉精事件",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8F%8C%E6%B1%87%E7%98%A6%E8%82%89%E7%B2%BE%E4%BA%8B%E4%BB%B6"
+   },
+   {
+    "title": "中国政府网：河南“瘦肉精”系列案已经全部审结 113人被判刑（存档）",
+    "url": "https://web.archive.org/web/20220527133944/http://www.gov.cn/jrzg/2011-11/25/content_2003466.htm"
+   }
+  ]
+ },
+ {
+  "id": "2011-shanghai-dyed-buns",
+  "date": "2011-04-11",
+  "title": "上海盛禄“染色馒头”事件",
+  "brands": [
+   "盛禄食品"
+  ],
+  "category": "添加剂",
+  "region": "上海宝山",
+  "summary": "央视《消费主张》曝光上海盛禄食品公司在玉米馒头中添加柠檬黄，回收超市过期馒头重新加工，并以上市日期冒充生产日期，供货联华、华联等10家超市，每天约3万个进入柜台。抽检还发现甜蜜素超标。",
+  "harm": "销售金额62万余元",
+  "outcome": "法定代表人叶维禄判9年、罚金65万元，徐剑明、谢维铣各判5年；企业被吊销执照",
+  "sources": [
+   {
+    "title": "央视网（新华社）：上海“染色馒头案”一审宣判 主犯被判处有期徒刑9年",
+    "url": "http://news.cntv.cn/china/20110926/114444.shtml"
+   },
+   {
+    "title": "中新网：上海“染色”馒头案追踪",
+    "url": "http://www.chinanews.com/cj/2011/04-14/2971389.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2011-pingliang-milk-poisoning",
+  "date": "2011-04-07",
+  "title": "甘肃平凉散装牛奶中毒致3名婴幼儿死亡",
+  "brands": [],
+  "category": "乳制品",
+  "region": "甘肃平凉",
+  "summary": "甘肃平凉市发生食用散装牛奶中毒事件，已有3名婴幼儿死亡，两家医院另有35名疑似牛奶中毒病患。",
+  "harm": "3名婴幼儿死亡，35人疑似中毒",
+  "outcome": "",
+  "sources": [
+   {
+    "title": "维基百科：2011年4月中國大陸（大事记）",
+    "url": "https://zh.wikipedia.org/wiki/2011%E5%B9%B44%E6%9C%88%E4%B8%AD%E5%9C%8B%E5%A4%A7%E9%99%B8"
+   }
+  ]
+ },
+ {
+  "id": "2011-shenyang-toxic-bean-sprouts",
+  "date": "2011-04",
+  "title": "沈阳查获数十吨“毒豆芽”",
+  "brands": [],
+  "category": "添加剂",
+  "region": "辽宁沈阳",
+  "summary": "沈阳警方查获含致癌物的毒豆芽25吨，8人被刑拘，3天内查获数量升至40吨；黑作坊老板质问“大家都这么干凭什么抓我”，相关部门在专题会上互称“不归我管”，暴露监管空白。",
+  "harm": "查获约40吨",
+  "outcome": "8人刑拘",
+  "sources": [
+   {
+    "title": "维基百科：2011年4月中國大陸（大事记）",
+    "url": "https://zh.wikipedia.org/wiki/2011%E5%B9%B44%E6%9C%88%E4%B8%AD%E5%9C%8B%E5%A4%A7%E9%99%B8"
+   }
+  ]
+ },
+ {
+  "id": "2011-beef-paste",
+  "date": "2011-04-18",
+  "title": "“牛肉膏”猪肉变牛肉曝光",
+  "brands": [],
+  "category": "添加剂",
+  "region": "多省市",
+  "summary": "多家媒体在多个省市发现餐馆使用“牛肉膏”等添加剂，把猪肉做成“牛肉”欺骗顾客，还有可让猪肉变鸡、变羊、变墨鱼的添加剂；广州工商称“牛肉膏”并未被禁用，引发争议。",
+  "harm": "",
+  "outcome": "",
+  "sources": [
+   {
+    "title": "维基百科：2011年4月中國大陸（大事记）",
+    "url": "https://zh.wikipedia.org/wiki/2011%E5%B9%B44%E6%9C%88%E4%B8%AD%E5%9C%8B%E5%A4%A7%E9%99%B8"
+   }
+  ]
+ },
+ {
+  "id": "2011-dongguan-toxic-noodles",
+  "date": "2011-04",
+  "title": "东莞粉丝作坊掺墨汁、石蜡",
+  "brands": [],
+  "category": "添加剂",
+  "region": "广东东莞",
+  "summary": "东莞17家粉丝生产作坊被指在本应以红薯为原料的粉丝中掺入墨汁、工业染料和石蜡以降低成本。",
+  "harm": "",
+  "outcome": "作坊被查处",
+  "sources": [
+   {
+    "title": "China Daily: Noodle makers in hot water（存档）",
+    "url": "https://web.archive.org/web/20150924012937/http://www.chinadaily.com.cn/china/2011-04/25/content_12383708.htm"
+   },
+   {
+    "title": "Wikipedia: Food safety incidents in China",
+    "url": "https://en.wikipedia.org/wiki/Food_safety_incidents_in_China"
+   }
+  ]
+ },
+ {
+  "id": "2011-wufangzhai-moldy-zongzi",
+  "date": "2011-05-13",
+  "title": "南京孕妇食五芳斋霉变粽子后流产",
+  "brands": [
+   "五芳斋"
+  ],
+  "category": "过期变质",
+  "region": "江苏南京",
+  "summary": "南京一名孕妇食用在超市购买的五芳斋速冻粽子后呕吐腹泻，未食用的粽子多有霉变，随后胎儿流产。工商调查发现南京分公司至门店用常温车辆运输、超市冷藏条件不达标，致粽子冷热交替变质。",
+  "harm": "1名孕妇流产（因果关系为当事人所述）",
+  "outcome": "白下区工商局介入调查",
+  "sources": [
+   {
+    "title": "新华网：南京“五芳斋”霉变粽子致孕妇流产事件调查（存档）",
+    "url": "https://web.archive.org/web/20110614202123/http://news.xinhuanet.com/fortune/2011-06/07/c_121503242.htm"
+   },
+   {
+    "title": "维基百科：五芳斋霉粽子事件",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E8%8A%B3%E6%96%8B%E9%9C%89%E7%B2%BD%E5%AD%90%E4%BA%8B%E4%BB%B6"
+   }
+  ]
+ },
+ {
+  "id": "2011-walmart-chongqing-fake-green-pork",
+  "date": "2011-10",
+  "title": "重庆沃尔玛以普通猪肉冒充“绿色猪肉”",
+  "brands": [
+   "沃尔玛"
+  ],
+  "category": "肉类",
+  "region": "重庆",
+  "summary": "重庆市食品安全新闻发布会通报，沃尔玛在渝门店以普通猪肉冒充绿色猪肉销售。",
+  "harm": "",
+  "outcome": "没收违法所得并处五倍罚款269万元，涉事门店停业整顿15天",
+  "sources": [
+   {
+    "title": "维基百科：沃尔玛",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B2%83%E5%B0%94%E7%8E%9B"
+   }
+  ]
+ },
+ {
+  "id": "2011-gutter-oil-crackdown",
+  "date": "2011-10",
+  "title": "地沟油案集中曝光，两高一部明确最高可判死刑",
+  "brands": [],
+  "category": "食用油",
+  "region": "浙江金华等多地",
+  "summary": "2010年专家估计地沟油占餐饮用油一成以上。2011年10月公安部在金华查获以腐败变质动物内脏炼油的窝点，当年公安部侦破案件查获地沟油100多吨；2012年2月最高法、最高检、公安部联合发文，列出七类地沟油犯罪量刑标准，最高可判死刑。",
+  "harm": "",
+  "outcome": "2012年两高一部通知：地沟油犯罪最高可判死刑",
+  "sources": [
+   {
+    "title": "维基百科：地沟油",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E6%B2%9F%E6%B2%B9"
+   },
+   {
+    "title": "Wikipedia: Gutter oil",
+    "url": "https://en.wikipedia.org/wiki/Gutter_oil"
+   }
+  ]
+ },
+ {
+  "id": "2012-coca-cola-shanxi-chlorine",
+  "date": "2012-04-17",
+  "title": "可口可乐山西工厂含氯水混入饮料",
+  "brands": [
+   "可口可乐"
+  ],
+  "category": "饮料",
+  "region": "山西太原",
+  "summary": "中央人民广播电台报道，可口可乐（山西）饮料公司一名维修工2月3日误操作阀门，致消毒用含氯处理水混入可乐，涉及9个批次。山西质监部门公布游离余氯未超标、产品不会造成伤害，但检测只覆盖2月5日至8日产品，遭媒体质疑。",
+  "harm": "9个批次",
+  "outcome": "官方称未超标，检测范围受质疑",
+  "sources": [
+   {
+    "title": "维基百科：可口可乐（山西）饮料有限公司",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8F%AF%E5%8F%A3%E5%8F%AF%E4%B9%90%EF%BC%88%E5%B1%B1%E8%A5%BF%EF%BC%89%E9%A5%AE%E6%96%99%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"
+   }
+  ]
+ },
+ {
+  "dedup_id": "2012-toxic-capsules",
+  "id": "2012-toxic-capsules",
+  "date": "2012-04-15",
+  "title": "毒胶囊事件：工业明胶制药用胶囊铬超标",
+  "brands": [
+   "修正药业",
+   "通化金马",
+   "长春海外制药"
+  ],
+  "category": "其他",
+  "region": "河北、江西、浙江新昌",
+  "summary": "央视《每周质量报告》曝光河北、江西企业用皮革下脚料生产工业明胶，卖给浙江新昌胶囊厂制成药用胶囊，流入9家药企13个批次药品，铬含量最高超标90多倍。国家药监局紧急暂停销售相关产品，吊销3家胶囊企业药品生产许可证。",
+  "harm": "查扣胶囊7700余万粒",
+  "outcome": "新昌主犯王清以生产、销售有毒有害食品罪判11年，共7人获刑；公安立案7起、逮捕9人、刑拘45人（2012年4月）",
+  "sources": [
+   {
+    "title": "人民网：2万涉案者被惩处 胶囊市场得以净化",
+    "url": "http://society.people.com.cn/n/2013/0415/c1008-21130198.html"
+   },
+   {
+    "title": "BBC中文：有毒胶囊案：浙江新昌七人被判刑",
+    "url": "https://www.bbc.com/zhongwen/simp/china/2013/02/130207_china_capsule_sentencing"
+   }
+  ]
+ },
+ {
+  "id": "2012-germany-strawberries-norovirus",
+  "date": "2012-10",
+  "title": "中国产冷冻草莓致德国逾1.1万名儿童感染诺如病毒",
+  "brands": [],
+  "category": "其他",
+  "region": "出口德国",
+  "summary": "德国学校和幼儿园供餐中使用的中国产冷冻草莓被诺如病毒污染，导致逾1.1万名儿童患病，是德国最大规模的食源性疾病暴发之一。",
+  "harm": "逾1.1万名儿童患病",
+  "outcome": "",
+  "sources": [
+   {
+    "title": "Shanghaiist: Contaminated strawberries from China infect over 11,000 children in Germany（存档）",
+    "url": "https://web.archive.org/web/20140908064951/http://shanghaiist.com/2012/10/12/contaminated_strawberries_from_chin.php"
+   },
+   {
+    "title": "Wikipedia: Food safety incidents in China",
+    "url": "https://en.wikipedia.org/wiki/Food_safety_incidents_in_China"
+   }
+  ]
+ },
+ {
+  "id": "2012-jiuguijiu-plasticizer",
+  "date": "2012-11",
+  "title": "酒鬼酒塑化剂风波",
+  "brands": [
+   "酒鬼酒"
+  ],
+  "category": "添加剂",
+  "region": "湖南吉首",
+  "summary": "2012年底，湖南酒鬼酒被检出塑化剂，卷入白酒塑化剂风波，导致停产整改后才复产。",
+  "harm": "",
+  "outcome": "停产整改",
+  "sources": [
+   {
+    "title": "维基百科：酒鬼酒",
+    "url": "https://zh.wikipedia.org/wiki/%E9%85%92%E9%AC%BC%E9%85%92"
+   }
+  ]
+ },
+ {
+  "id": "2012-kfc-fast-growing-chicken",
+  "date": "2012-12-18",
+  "title": "肯德基“速生鸡”事件",
+  "brands": [
+   "肯德基",
+   "百胜"
+  ],
+  "category": "农药兽药",
+  "region": "山东（供货上海）",
+  "summary": "央视报道山东部分养殖场的速生鸡未经检验流入百胜餐饮集团上海物流中心，进入肯德基。百胜集团2013年1月发布致消费者公开信回应检测结果。",
+  "harm": "",
+  "outcome": "百胜公开致歉信；涉事供应商被淘汰",
+  "sources": [
+   {
+    "title": "维基百科：肯德基·速生鸡",
+    "url": "https://zh.wikipedia.org/wiki/%E8%82%AF%E5%BE%B7%E5%9F%BA"
+   }
+  ]
+ },
+ {
+  "id": "2013-huangpu-dead-pigs",
+  "date": "2013-03",
+  "title": "黄浦江漂浮上万头死猪",
+  "brands": [],
+  "category": "肉类",
+  "region": "上海松江、浙江嘉兴",
+  "summary": "2013年3月起黄浦江上海松江段打捞出大量高度腐败死猪，来源为上游浙江嘉兴，养殖户因处理费用高抛弃死猪，部分养殖户被立案调查。截至3月20日上海累计打捞10395头，嘉兴另收集4664头。",
+  "harm": "两地合计近1.5万头死猪",
+  "outcome": "部分养殖户被立案调查",
+  "sources": [
+   {
+    "title": "维基百科：黄浦江死猪漂流事件",
+    "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B5%A6%E6%B1%9F%E6%AD%BB%E7%8C%AA%E6%BC%82%E6%B5%81%E4%BA%8B%E4%BB%B6"
+   },
+   {
+    "title": "Shanghaiist: Illegal pig dealers in Zhejiang linked to Shanghai hog wash（存档）",
+    "url": "https://web.archive.org/web/20130522202606/http://shanghaiist.com/2013/03/26/illegal_pig-dealers_in_zhejiang_linked_to_shanghai_river_hogs.php"
+   }
+  ]
+ },
+ {
+  "id": "2013-fake-mutton-rat-meat",
+  "date": "2013-05-02",
+  "title": "公安部通报以鼠、狐、貂肉冒充羊肉案",
+  "brands": [],
+  "category": "肉类",
+  "region": "江苏、上海",
+  "summary": "公安部公布十起打击肉制品犯罪典型案例，其中不法分子以狐狸、水貂、老鼠等动物肉冒充羊肉销往上海、江苏等地农贸市场。",
+  "harm": "",
+  "outcome": "公安部挂牌打击，涉案人员被抓",
+  "sources": [
+   {
+    "title": "公安部：公安部公布十起打击肉制品犯罪典型案例（存档）",
+    "url": "https://web.archive.org/web/20130724104249/http://www.mps.gov.cn/n16/n1237/n1342/n803715/3772293.html"
+   },
+   {
+    "title": "Wikipedia: Food safety incidents in China",
+    "url": "https://en.wikipedia.org/wiki/Food_safety_incidents_in_China"
+   }
+  ]
+ },
+ {
+  "id": "2013-guangzhou-cadmium-rice",
+  "date": "2013-05-16",
+  "title": "广州镉超标大米事件",
+  "brands": [],
+  "category": "重金属",
+  "region": "广东广州、湖南攸县",
+  "summary": "广州市食药监局公布一季度餐饮环节抽检，18批次米及米制品中8批次镉超标，6批大米产自湖南攸县、衡东。在舆论压力下才公布涉事餐饮单位和厂家。随后广东省抽检2208批次大米，120批次镉超标，最高约为标准值近6倍。",
+  "harm": "广东抽检120批次镉超标",
+  "outcome": "涉事米厂停产整顿，问题大米下架封存",
+  "sources": [
+   {
+    "title": "BBC中文：两高校食堂名列广州大米镉超标名单",
+    "url": "https://www.bbc.com/zhongwen/simp/china/2013/05/130518_guangzhou_rice"
+   },
+   {
+    "title": "人民网：广州公布8批次镉大米生产厂家及品牌",
+    "url": "http://politics.people.com.cn/n/2013/0519/c70731-21532618.html"
+   }
+  ]
+ },
+ {
+  "id": "2013-cangnan-recycled-expired-meat",
+  "date": "2013-06",
+  "title": "温州苍南地下作坊翻新过期鸡爪鸭头",
+  "brands": [],
+  "category": "过期变质",
+  "region": "浙江温州苍南",
+  "summary": "温州警方关闭苍南县10家地下作坊，查获大量化学添加剂和色素，作坊用其清洗、处理过期鸡爪、鸡翅、鸭头、鸭肉后再卖给公众。",
+  "harm": "",
+  "outcome": "10家作坊被关闭",
+  "sources": [
+   {
+    "title": "Shanghai Daily: 'Recycled' rotting meat snacks sold to public（存档）",
+    "url": "https://web.archive.org/web/20131110121855/http://www.shanghaidaily.com/national/Recycled-rotting-meat-snacks-sold-to-public-/shdaily.shtml"
+   },
+   {
+    "title": "Wikipedia: Food safety incidents in China",
+    "url": "https://en.wikipedia.org/wiki/Food_safety_incidents_in_China"
+   }
+  ]
+ },
+ {
+  "id": "2013-fonterra-botulism-scare",
+  "date": "2013-08-03",
+  "title": "恒天然浓缩乳清蛋白疑含肉毒杆菌",
+  "brands": [
+   "恒天然"
+  ],
+  "category": "乳制品",
+  "region": "新西兰（中国进口）",
+  "summary": "新西兰恒天然宣布部分浓缩乳清蛋白可能受肉毒杆菌污染，这些原料被用于多家第三方婴幼儿奶粉和饮料，全球7国约1000吨产品召回。中国暂停进口恒天然乳清蛋白及以其为原料的澳大利亚产婴幼儿奶粉基粉。后证实为不产毒的产孢梭菌，属虚惊。",
+  "harm": "无患病报告",
+  "outcome": "中国暂停相关进口；后证实为虚惊",
+  "sources": [
+   {
+    "title": "维基百科：恒天然集团肉毒杆菌事件",
+    "url": "https://zh.wikipedia.org/wiki/%E6%81%92%E5%A4%A9%E7%84%B6%E9%9B%86%E5%9B%A2%E8%82%89%E6%AF%92%E6%9D%86%E8%8F%8C%E4%BA%8B%E4%BB%B6"
+   }
+  ]
+ },
+ {
+  "id": "2013-xian-fake-beef",
+  "date": "2013-09",
+  "title": "西安查获用猪肉制作的17吨假牛肉",
+  "brands": [],
+  "category": "肉类",
+  "region": "陕西西安",
+  "summary": "西安附近数个作坊被查封，这些作坊以廉价猪肉加工成假牛肉出售，查获约17吨。",
+  "harm": "约17吨假牛肉",
+  "outcome": "作坊被查封",
+  "sources": [
+   {
+    "title": "金融界：西安查获17吨假牛肉 用便宜猪肉制作（存档）",
+    "url": "https://web.archive.org/web/20131110121630/http://stock.jrj.com.cn/2013/09/13140115837340.shtml"
+   },
+   {
+    "title": "Wikipedia: Food safety incidents in China",
+    "url": "https://en.wikipedia.org/wiki/Food_safety_incidents_in_China"
+   }
+  ]
+ },
+ {
+  "id": "2014-shanghai-husi-expired-meat",
+  "date": "2014-07-20",
+  "title": "上海福喜过期肉事件",
+  "brands": [
+   "福喜",
+   "麦当劳",
+   "肯德基",
+   "必胜客",
+   "星巴克",
+   "汉堡王"
+  ],
+  "category": "过期变质",
+  "region": "上海嘉定、河北",
+  "summary": "上海电视台卧底调查曝光麦当劳、肯德基供应商上海福喜将落地肉、过期鸡皮鸡胸肉、发绿冷冻牛排等再加工，篡改保质期。法院查明两家福喜公司将百胜退货或过期产品重新加工销售，金额分别41.9万余元和125.1万余元。",
+  "harm": "",
+  "outcome": "两家福喜公司各被判罚金120万元，10人获刑；上海福喜另被行政罚款1698.4万元、吊销许可证",
+  "sources": [
+   {
+    "title": "新华网：福喜公司生产、销售伪劣产品案一审宣判",
+    "url": "http://www.xinhuanet.com/politics/2016-02/01/c_1117960614.htm"
+   },
+   {
+    "title": "澎湃新闻：上海市食药监管局：福喜认罚1698.4万元，将纳入黑名单",
+    "url": "https://www.thepaper.cn/newsDetail_forward_1538205"
+   }
+  ]
+ },
+ {
+  "id": "2015-zombie-meat-smuggling",
+  "date": "2015-06-23",
+  "title": "“僵尸肉”走私冻肉专项打击",
+  "brands": [],
+  "category": "过期变质",
+  "region": "广西、广东、湖南、云南等",
+  "summary": "海关总署部署打击冻品走私，6月在14省统一行动打掉21个团伙、涉案冻品10万余吨、货值超30亿元；截至6月23日全国海关查证走私冻品42万吨。部分冻肉生产日期已达四五年，有报道称“肉龄”长达三四十年，未经检验检疫、部分腐败变质。",
+  "harm": "查证走私冻品42万吨",
+  "outcome": "走私冻品一律销毁；三部门发布打击通告",
+  "sources": [
+   {
+    "title": "新华网：揭开冻品走私利益链",
+    "url": "http://www.xinhuanet.com/politics/2015-06/30/c_1115774023.htm"
+   },
+   {
+    "title": "BBC News: China 'seizes 40-year-old meat in crackdown on smugglers'",
+    "url": "https://www.bbc.com/news/world-asia-china-33254123"
+   }
+  ]
+ },
+ {
+  "id": "2015-fake-iodized-salt",
+  "date": "2015-07-02",
+  "title": "工业盐冒充食用碘盐流入多省",
+  "brands": [],
+  "category": "其他",
+  "region": "北京、天津、江苏及北方多省",
+  "summary": "警方破获以工业盐冒充“北京碘盐”的大案，数年间在北京、天津及北方5省销售2万余吨假盐，22人被捕，涉案约2000万元。",
+  "harm": "2万余吨假盐",
+  "outcome": "22人被捕",
+  "sources": [
+   {
+    "title": "中国警察网：工业盐变身食用盐 2万余吨假劣食用盐流向市场（存档）",
+    "url": "https://web.archive.org/web/20210629155618/http://news.cpd.com.cn/n3559/c29311287/content.html"
+   },
+   {
+    "title": "HKFP: Chinese police raided massive fake salt factory worth ¥20 mil",
+    "url": "https://hongkongfp.com/2015/07/02/chinese-police-raided-massive-fake-salt-factory-worth-20-mil/"
+   }
+  ]
+ },
+ {
+  "id": "2015-goat-formula-nitrate",
+  "date": "2015-06",
+  "title": "陕西三家企业羊奶粉硝酸盐等超标被责令召回",
+  "brands": [
+   "飞鹤关山",
+   "圣唐群龙"
+  ],
+  "category": "乳制品",
+  "region": "陕西",
+  "summary": "例行抽检发现陕西飞鹤关山乳业、西安飞鹤关山乳业、陕西圣唐群龙乳业共7批次婴幼儿羊奶粉不合格，检出硝酸盐或硒超标，6月23日相关批次被召回。",
+  "harm": "7批次",
+  "outcome": "召回7批次",
+  "sources": [
+   {
+    "title": "HKFP: Chinese infant formula recalled after failing safety tests",
+    "url": "https://hongkongfp.com/2015/06/24/chinese-infant-formula-recalled-after-failing-safety-tests/"
+   },
+   {
+    "title": "Wikipedia: Food safety incidents in China",
+    "url": "https://en.wikipedia.org/wiki/Food_safety_incidents_in_China"
+   }
+  ]
+ },
+ {
+  "id": "2016-eleme-unlicensed-kitchens",
+  "date": "2016-03-15",
+  "title": "央视3·15曝光饿了么平台黑作坊",
+  "brands": [
+   "饿了么"
+  ],
+  "category": "餐饮连锁",
+  "region": "北京等地",
+  "summary": "央视3·15晚会曝光饿了么平台入驻餐馆卫生堪忧，平台允许商家虚构地址、上传虚假实体照片，甚至让无照黑作坊入驻；北京通州食药局对涉事餐厅设备查封。",
+  "harm": "",
+  "outcome": "涉事商家被查处，平台整改",
+  "sources": [
+   {
+    "title": "维基百科：淘宝闪购（原饿了么）·黑作坊曝光",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD"
+   }
+  ]
+ },
+ {
+  "id": "2017-zengcheng-carcass-oil",
+  "date": "2017-07",
+  "title": "广州增城工厂用腐烂死猪炼油",
+  "brands": [],
+  "category": "食用油",
+  "region": "广东广州增城",
+  "summary": "记者曝光广州增城一家炼油厂用腐烂猪尸炼油，恶臭让附近村民夜间不敢开窗。",
+  "harm": "",
+  "outcome": "",
+  "sources": [
+   {
+    "title": "That's Guangzhou: Rotting Pig Carcasses Turned Into Oil（存档）",
+    "url": "https://web.archive.org/web/20201111184117/https://www.thatsmags.com/guangzhou/post/19810/zengcheng-factory-caught-turning-rotting-pig-carcasses-into-oil"
+   },
+   {
+    "title": "Wikipedia: Food safety incidents in China",
+    "url": "https://en.wikipedia.org/wiki/Food_safety_incidents_in_China"
+   }
+  ]
+ },
+ {
+  "id": "2017-haidilao-rats-kitchen",
+  "date": "2017-08-25",
+  "title": "海底捞北京两门店后厨老鼠乱窜",
+  "brands": [
+   "海底捞"
+  ],
+  "category": "餐饮连锁",
+  "region": "北京",
+  "summary": "《法制晚报》记者卧底海底捞北京劲松店、太阳宫店近4个月，发现配料房、洗碗间等有老鼠爬进食物柜，扫下水道的扫把被用来清洁洗碗机，洗碗机内满是腐烂残渣。海底捞承认问题属实并致歉。",
+  "harm": "",
+  "outcome": "两店停业整改，太阳宫店9月30日、劲松店12月恢复营业",
+  "sources": [
+   {
+    "title": "维基百科：海底捞",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%BA%95%E6%8D%9E"
+   }
+  ]
+ },
+ {
+  "id": "2017-shenzhen-methanol-liquor",
+  "date": "2017-11",
+  "title": "深圳酒吧假酒甲醇中毒13人",
+  "brands": [],
+  "category": "饮料",
+  "region": "广东深圳",
+  "summary": "广东深圳发生假酒中毒事件，13人饮用含甲醇的假冒酒类后中毒，引发对酒吧酒水来源的关注。",
+  "harm": "13人中毒",
+  "outcome": "",
+  "sources": [
+   {
+    "title": "That's Shenzhen: 13 Poisoned by Fake Alcohol（存档）",
+    "url": "https://web.archive.org/web/20201127124500/https://www.thatsmags.com/shenzhen/post/21534/13-poisoned-by-fake-alcohol-in-guangdong"
+   },
+   {
+    "title": "Wikipedia: Food safety incidents in China",
+    "url": "https://en.wikipedia.org/wiki/Food_safety_incidents_in_China"
+   }
+  ]
+ },
+ {
+  "dedup_id": "2018-shanghai-zhongxin-school-canteen",
+  "id": "2018-shanghai-zhongxin-school-canteen",
+  "date": "2018-10-19",
+  "title": "上海中芯学校食堂食材霉变",
+  "brands": [
+   "怡乐食（金巴斯）"
+  ],
+  "category": "餐饮连锁",
+  "region": "上海浦东",
+  "summary": "上海民办中芯学校家长参观后厨，发现番茄、洋葱腐烂变质、食物加工日期造假，引发群体抗议。食堂供应商金巴斯集团旗下怡乐食被暂停服务并立案调查。",
+  "harm": "",
+  "outcome": "供应商被暂停并立案；校长等3人免职",
+  "sources": [
+   {
+    "title": "维基百科：2018年上海中芯学校食品安全事件",
+    "url": "https://zh.wikipedia.org/wiki/2018%E5%B9%B4%E4%B8%8A%E6%B5%B7%E4%B8%AD%E8%8A%AF%E5%AD%A6%E6%A0%A1%E9%A3%9F%E5%93%81%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6"
+   }
+  ]
+ },
+ {
+  "id": "2018-domestic-salmon-trout",
+  "date": "2018-05",
+  "title": "国产“三文鱼”实为淡水虹鳟争议",
+  "brands": [],
+  "category": "其他",
+  "region": "青海龙羊峡等",
+  "summary": "央视财经报道国内“三文鱼”销量近三分之一来自青海龙羊峡水库养殖场，实为淡水虹鳟；部分商家宣称可像大西洋鲑一样生吃。8月中国水产流通与加工协会拟将虹鳟纳入“生食三文鱼”团体标准，被批侵犯消费者知情权并存在寄生虫风险。",
+  "harm": "",
+  "outcome": "团体标准争议，未达成共识",
+  "sources": [
+   {
+    "title": "维基百科：国产三文鱼争议",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E4%BA%A7%E4%B8%89%E6%96%87%E9%B1%BC%E4%BA%89%E8%AE%AE"
+   }
+  ]
+ },
+ {
+  "dedup_id": "2019-chengdu-no7-experimental-canteen",
+  "id": "2019-chengdu-school-canteen",
+  "date": "2019-03-12",
+  "title": "成都七中实验学校食堂食材霉变",
+  "brands": [],
+  "category": "餐饮连锁",
+  "region": "四川成都温江",
+  "summary": "成都七中实验学校家长参观食堂发现食材腐烂发霉，引发家长聚集抗议，警方带离多人。官方检测粉条霉斑不合格，校长被免职、学校举办方被立案调查；警方称部分“问题食品”系人为，3名家长因寻衅滋事被控制。",
+  "harm": "852名学生体检，77名就诊，3名住院",
+  "outcome": "校长免职，供应商更换，举办方被立案调查",
+  "sources": [
+   {
+    "title": "维基百科：2019年成都校园食品安全事件",
+    "url": "https://zh.wikipedia.org/wiki/2019%E5%B9%B4%E6%88%90%E9%83%BD%E6%A0%A1%E5%9B%AD%E9%A3%9F%E5%93%81%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6"
+   },
+   {
+    "title": "BBC News: Anger over 'disgusting' food found in Chinese school kitchen",
+    "url": "https://www.bbc.com/news/world-asia-china-47565092"
+   }
+  ]
+ },
+ {
+  "id": "2020-chenzhou-big-head-babies",
+  "date": "2020-05-13",
+  "title": "郴州“大头娃娃”固体饮料冒充特医奶粉",
+  "brands": [
+   "倍氨敏",
+   "舒儿呔"
+  ],
+  "category": "乳制品",
+  "region": "湖南郴州永兴",
+  "summary": "湖南郴州多名幼儿长期食用被当作特医奶粉销售的蛋白固体饮料“倍氨敏”“舒儿呔”后出现营养不良、头骨畸形等症状；郴州市一院医生曾开出印有广告的处方笺推荐舒儿呔。湖南省通报称倍氨敏质量合格，是经销商虚假宣传，涉案儿童经鉴定不符合大头娃娃体征。",
+  "harm": "多名幼儿营养不良",
+  "outcome": "母婴店被罚200万元；2名官员免职；涉事医生一年内停止执业",
+  "sources": [
+   {
+    "title": "维基百科：2019-2020年湖南郴州大頭娃娃事件",
+    "url": "https://zh.wikipedia.org/wiki/2019-2020%E5%B9%B4%E6%B9%96%E5%8D%97%E9%83%B4%E5%B7%9E%E5%A4%A7%E9%A0%AD%E5%A8%83%E5%A8%83%E4%BA%8B%E4%BB%B6"
+   },
+   {
+    "title": "新京报：扒开郴州大头娃娃奶粉真面目（存档）",
+    "url": "https://web.archive.org/web/20200520204340/http://www.bjnews.com.cn/news/2020/05/13/727130.html"
+   }
+  ]
+ },
+ {
+  "id": "2020-nanning-sulfur-star-anise",
+  "date": "2020-09-25",
+  "title": "广西八角硫磺熏蒸成“公开秘密”",
+  "brands": [],
+  "category": "添加剂",
+  "region": "广西南宁",
+  "summary": "新华社报道，在广西八角主产区用硫磺熏蒸保存八角是“公开秘密”，检测显示市面八角二氧化硫残留超出国家标准16倍。",
+  "harm": "",
+  "outcome": "",
+  "sources": [
+   {
+    "title": "新华网：硫磺八角何以成为公开秘密（存档）",
+    "url": "https://web.archive.org/web/20220611113112/http://www.xinhuanet.com/comments/2020-09/25/c_1126538202.htm"
+   }
+  ]
+ },
+ {
+  "id": "2020-jixi-suantangzi-poisoning",
+  "date": "2020-10-05",
+  "title": "黑龙江鸡西酸汤子米酵菌酸中毒9人死亡",
+  "brands": [],
+  "category": "过期变质",
+  "region": "黑龙江鸡西鸡东县",
+  "summary": "鸡东县一家庭聚餐食用自制并冷冻近一年的玉米面酸汤子，9名食用者全部死亡。玉米面及患者胃液中检出高浓度米酵菌酸，定性为椰毒假单胞菌污染所致食物中毒。",
+  "harm": "9人死亡",
+  "outcome": "",
+  "sources": [
+   {
+    "title": "维基百科：2020年黑龙江省鸡西市食物中毒事件",
+    "url": "https://zh.wikipedia.org/wiki/2020%E5%B9%B4%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E9%B8%A1%E8%A5%BF%E5%B8%82%E9%A3%9F%E7%89%A9%E4%B8%AD%E6%AF%92%E4%BA%8B%E4%BB%B6"
+   },
+   {
+    "title": "The Independent: Family of nine in China dies after eating pot of noodles（存档）",
+    "url": "https://web.archive.org/web/20210524154623/https://www.independent.co.uk/news/world/asia/family-china-killed-noodles-die-bongkrekic-acid-heilongjiang-jixi-b1201859.html"
+   }
+  ]
+ },
+ {
+  "id": "2021-qingxian-clenbuterol-sheep",
+  "date": "2021-03-15",
+  "title": "央视3·15曝光河北青县“瘦肉精羊”",
+  "brands": [
+   "河北天一肉业"
+  ],
+  "category": "农药兽药",
+  "region": "河北沧州青县",
+  "summary": "央视3·15晚会曝光青县部分养殖户在出栏前给羊喂瘦肉精，“一只多卖五六十元”，问题羊肉流向河南、天津、无锡等地。涉事养殖场饲料检出瘦肉精阳性，天津静海2批次羊肉检出瘦肉精。",
+  "harm": "",
+  "outcome": "天一肉业食品经营许可证被注销；检察机关提起6件刑事附带民事公益诉讼，16名被告承担惩罚性赔偿金54万余元",
+  "sources": [
+   {
+    "title": "新华网：河北青县全面封控排查“瘦肉精”问题羊 3名涉事人员被控制",
+    "url": "http://www.xinhuanet.com/politics/2021-03/16/c_1127216445.htm"
+   },
+   {
+    "title": "最高检：“3·15”检察机关食品药品安全公益诉讼典型案例",
+    "url": "https://www.spp.gov.cn/spp/xwfbh/dxal/202203/t20220315_549251.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2021-starbucks-wuxi-expired",
+  "date": "2021-12-13",
+  "title": "星巴克无锡门店使用过期食材",
+  "brands": [
+   "星巴克"
+  ],
+  "category": "餐饮连锁",
+  "region": "江苏无锡",
+  "summary": "《新京报》记者卧底无锡两家星巴克门店，发现过期食材继续使用、主管和店员篡改保质期、保质期仅一天的糕点次日偷偷上架。无锡市场监管局约谈星巴克负责人。",
+  "harm": "",
+  "outcome": "2家涉事门店停业整改",
+  "sources": [
+   {
+    "title": "维基百科：星巴克·使用过期食材事件",
+    "url": "https://zh.wikipedia.org/wiki/%E6%98%9F%E5%B7%B4%E5%85%8B"
+   }
+  ]
+ },
+ {
+  "id": "2022-tukeng-pickled-cabbage",
+  "date": "2022-03-15",
+  "title": "央视3·15曝光“土坑酸菜”",
+  "brands": [
+   "插旗菜业",
+   "康师傅",
+   "统一"
+  ],
+  "category": "添加剂",
+  "region": "湖南",
+  "summary": "央视3·15晚会曝光湖南插旗菜业等企业在无防护土坑腌制酸菜，工人赤脚踩踏、乱扔烟头；插旗菜业曾为康师傅等供货。康师傅致歉并终止合作，老坛酸菜面在电商平台全面下架。",
+  "harm": "",
+  "outcome": "康师傅致歉并终止插旗菜业供应商资格，老坛酸菜面下架",
+  "sources": [
+   {
+    "title": "新华网：央视曝光土坑酸菜 统一、康师傅回应",
+    "url": "http://www.news.cn/fortune/2022-03/16/c_1128474323.htm"
+   },
+   {
+    "title": "维基百科：老坛酸菜牛肉面·食品安全问题",
+    "url": "https://zh.wikipedia.org/wiki/%E8%80%81%E5%9D%9B%E9%85%B8%E8%8F%9C%E7%89%9B%E8%82%89%E9%9D%A2"
+   }
+  ]
+ },
+ {
+  "id": "2022-huaian-pork-as-beef",
+  "date": "2022-03-22",
+  "title": "淮安夫妻将猪肉上色冒充牛肉获利80余万",
+  "brands": [],
+  "category": "肉类",
+  "region": "江苏淮安",
+  "summary": "淮安一对夫妻以猪肉为原料，用亚硝酸钠浸泡、胭脂红上色，加工成“牛肉”出售，获利80余万元，所售猪肉亚硝酸盐含量超国标7倍。",
+  "harm": "亚硝酸盐超标7倍",
+  "outcome": "被依法惩处",
+  "sources": [
+   {
+    "title": "新浪财经：严惩！夫妻将猪肉上色当牛肉卖获利80余万（存档）",
+    "url": "https://web.archive.org/web/20220611113117/https://finance.sina.com.cn/chanjing/cyxw/2022-03-22/doc-imcwiwss7489937.shtml"
+   }
+  ]
+ },
+ {
+  "dedup_id": "2023-jiangxi-rat-head-duck-neck",
+  "id": "2023-rat-head-duck-neck",
+  "date": "2023-06-01",
+  "title": "江西“鼠头鸭脖”事件",
+  "brands": [
+   "中快餐饮"
+  ],
+  "category": "餐饮连锁",
+  "region": "江西南昌",
+  "summary": "江西工业职业技术学院学生在中快餐饮经营的食堂饭菜中吃出疑似鼠头的异物，校方和当地市场监管局称是“鸭脖”，学生被要求“澄清”，舆论称“指鼠为鸭”。江西省联合调查组6月17日认定为老鼠类啮齿动物头部。",
+  "harm": "",
+  "outcome": "对校方及企业严肃处理，相关责任人被追责",
+  "sources": [
+   {
+    "title": "维基百科：鼠头鸭脖事件",
+    "url": "https://zh.wikipedia.org/wiki/%E9%BC%A0%E5%A4%B4%E9%B8%AD%E8%84%96%E4%BA%8B%E4%BB%B6"
+   },
+   {
+    "title": "CNN: Strange thing found in student's meal is rat head",
+    "url": "https://edition.cnn.com/2023/06/21/china/china-rat-head-student-food-intl-hnk/index.html"
+   }
+  ]
+ },
+ {
+  "id": "2024-fuyang-pork-jowl-prepared-dish",
+  "date": "2024-03-15",
+  "title": "央视3·15曝光槽头肉做梅菜扣肉预制菜",
+  "brands": [
+   "厨先生",
+   "东辉食品",
+   "春天食品"
+  ],
+  "category": "预制菜",
+  "region": "安徽阜阳",
+  "summary": "央视3·15晚会曝光阜阳春天食品、安徽东辉食品、安徽厨先生食品用未经严格处理、带淋巴和腺体的槽头肉制作梅菜扣肉预制菜，车间污水横流、原料霉斑。阜阳市当晚查封企业、传唤法人代表，产品下架召回。",
+  "harm": "",
+  "outcome": "三企业被吊销食品生产许可证、列入严重违法失信名单，合计罚款约1287.2万元",
+  "sources": [
+   {
+    "title": "新华网：315曝光的3家槽头肉涉事公司被罚1287万元",
+    "url": "http://www.xinhuanet.com/legal/20240513/ccb5571426f34b5c928a1287aed31b2f/c.html"
+   },
+   {
+    "title": "新京报：3·15曝光槽头肉3家公司被吊销生产许可证，罚款1287万元",
+    "url": "https://m.bjnews.com.cn/detail/1715430856169101.html"
+   }
+  ]
+ },
+ {
+  "id": "2024-tanker-cooking-oil",
+  "date": "2024-07-02",
+  "title": "罐车运输煤制油后不清洗直接装食用油",
+  "brands": [
+   "中储粮",
+   "汇福粮油"
+  ],
+  "category": "食用油",
+  "region": "河北、宁夏等",
+  "summary": "《新京报》曝光部分罐车运完煤制油后未清洗即装运食用大豆油，司机称混用不洗是行业“公开秘密”。国务院食安办牵头联合调查，8月25日公布结果称未发现其他同类问题。",
+  "harm": "",
+  "outcome": "2名司机被刑事立案，3人行政拘留；7家企业被罚，中储粮油脂（天津）被罚约286万元；邢台相关官员被问责；2025年起实施散装食用油运输强制国标",
+  "sources": [
+   {
+    "title": "维基百科：2024年中国大陆食用油罐车混运事件",
+    "url": "https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E9%A3%9F%E7%94%A8%E6%B2%B9%E7%BD%90%E8%BD%A6%E6%B7%B7%E8%BF%90%E4%BA%8B%E4%BB%B6"
+   },
+   {
+    "title": "CNN: Food safety scandal rocks China as report claims cooking oil carried in same trucks as fuel",
+    "url": "https://www.cnn.com/2024/07/10/food/china-oil-food-safety-scandal-sinograin-intl-hnk/index.html"
+   },
+   {
+    "title": "国务院食安办（央视新闻·澎湃）：国务院食安办通报对媒体反映的“罐车运输食用植物油乱象问题”调查处置情况",
+    "url": "https://www.thepaper.cn/newsDetail_forward_28524244"
+   }
+  ]
+ },
+ {
+  "dedup_id": "2025-tianshui-kindergarten-lead",
+  "id": "2025-tianshui-kindergarten-lead",
+  "date": "2025-07-01",
+  "title": "甘肃天水幼儿园幼儿铅中毒",
+  "brands": [
+   "褐石培心幼儿园"
+  ],
+  "category": "重金属",
+  "region": "甘肃天水麦积区",
+  "summary": "天水褐石培心幼儿园两百余名幼儿血铅超标，调查确认为食堂在三色枣发糕等食品中违规添加不可食用颜料所致；天水市二院存在违规修改血铅数据、甘肃省疾控检测违规操作致数据失真。",
+  "harm": "血铅异常患儿247名（截至7月20日）",
+  "outcome": "实际负责人李慧芳判无期徒刑，执行园长朱敬琳判15年；17人被立案审查，10名官员被问责",
+  "sources": [
+   {
+    "title": "维基百科：2025年甘肃天水幼儿铅中毒事件",
+    "url": "https://zh.wikipedia.org/wiki/2025%E5%B9%B4%E7%94%98%E8%82%83%E5%A4%A9%E6%B0%B4%E5%B9%BC%E5%84%BF%E9%93%85%E4%B8%AD%E6%AF%92%E4%BA%8B%E4%BB%B6"
+   },
+   {
+    "title": "BBC News: China kindergarten poisoning: Investigation finds cover-up as six arrested",
+    "url": "https://www.bbc.co.uk/news/articles/cd973wdepgxo"
+   }
+  ]
+ },
+ {
+  "id": "2025-xibei-prepared-dishes",
+  "date": "2025-09-10",
+  "title": "西贝被指“几乎全是预制菜”争议",
+  "brands": [
+   "西贝"
+  ],
+  "category": "预制菜",
+  "region": "全国",
+  "summary": "罗永浩在微博称西贝“几乎全都是预制菜”，呼吁强制标注。西贝董事长贾国龙称“西贝不是预制菜”并开放后厨，但媒体画面显示菜品多为冷冻品加热、无明火烹饪，引发预制菜知情权讨论。",
+  "harm": "",
+  "outcome": "未涉及行政处罚，推动预制菜标注讨论",
+  "sources": [
+   {
+    "title": "维基百科：西贝餐饮·预制菜争议",
+    "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%B4%9D%E9%A4%90%E9%A5%AE"
+   }
+  ]
+ },
+ {
+  "dedup_id": "2025-shanghai-lvjie-shrimp",
+  "id": "2025-shanghai-lvjie-school-meals",
+  "date": "2025-09-15",
+  "title": "上海绿捷校园餐虾仁生虫事件",
+  "brands": [
+   "上海绿捷"
+  ],
+  "category": "餐饮连锁",
+  "region": "上海",
+  "summary": "上海绿捷公司驻静安区一小学食堂在虾仁中发现丽蝇幼虫，公司要求销毁当日配送全市211所学校的虾仁；徐汇区有家长反映虾仁炒蛋发臭。绿捷为500多所中小学、幼儿园供餐。",
+  "harm": "",
+  "outcome": "吊销绿捷食品经营许可证及营业执照，实控人张某华等8人被逮捕；光明食品集团接管484所学校供餐",
+  "sources": [
+   {
+    "title": "新华网：上海通报“绿捷食安事件” 8名责任人被依法执行逮捕",
+    "url": "http://www.news.cn/legal/20251114/d0e4effa059a468fb675841030ad8951/c.html"
+   },
+   {
+    "title": "维基百科：绿捷食安事件",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BB%BF%E6%8D%B7%E9%A3%9F%E5%AE%89%E4%BA%8B%E4%BB%B6"
+   }
+  ]
+ },
+ {
+  "id": "2026-ghost-takeaway-seven-platforms",
+  "date": "2026-04-17",
+  "title": "七大电商平台“幽灵外卖”被罚近36亿",
+  "brands": [
+   "拼多多",
+   "美团",
+   "京东",
+   "淘宝闪购",
+   "抖音",
+   "淘宝",
+   "天猫"
+  ],
+  "category": "餐饮连锁",
+  "region": "全国",
+  "summary": "由北京一宗蛋糕投诉牵出：平台通过API把订单转给“转单宝”等平台竞价代做，大量蛋糕店伪造食品经营许可证、无实体店，涉及“幽灵店铺”67604家、转单超360万单。调查中拼多多员工阻碍执法致执法人员受伤。",
+  "harm": "涉及幽灵店铺6.7万余家",
+  "outcome": "市场监管总局罚没35.97亿元，另罚法定代表人和食安总监1968.74万元；拼多多被罚15.14亿元",
+  "sources": [
+   {
+    "title": "市场监管总局：依法对拼多多、美团、京东等7家电商平台“幽灵外卖”系列案作出行政处罚（存档）",
+    "url": "https://web.archive.org/web/20260514200813/https://www.samr.gov.cn/xw/zj/art/2026/art_9714ee2bef9244819134ef4ffdd14017.html"
+   },
+   {
+    "title": "新华网：一份蛋糕订单牵出巨额罚单",
+    "url": "https://www.news.cn/20260417/1db3d428b5024488a51bd20221508c29/c.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-goose-leg-auntie-duck",
+  "date": "2026-06-09",
+  "title": "网红“鹅腿阿姨”被曝卖的是鸭腿",
+  "brands": [
+   "鹅腿阿姨"
+  ],
+  "category": "肉类",
+  "region": "北京海淀",
+  "summary": "在北大、清华周边走红的“鹅腿阿姨”陈秀凤在团购群公告“原材料是鸭腿”，家人向红星新闻确认，本人称因进不到鹅腿改卖鸭腿。海淀区市场监管局通报已介入调查其涉嫌误导消费者。",
+  "harm": "",
+  "outcome": "海淀区市场监管局立案核查",
+  "sources": [
+   {
+    "title": "维基百科：鹅腿阿姨售卖鸭腿事件",
+    "url": "https://zh.wikipedia.org/wiki/%E9%B9%85%E8%85%BF%E9%98%BF%E5%A7%A8%E5%94%AE%E5%8D%96%E9%B8%AD%E8%85%BF%E4%BA%8B%E4%BB%B6"
+   }
+  ]
+ },
+ {
+  "id": "2026-kangbao-formaldehyde-cabbage",
+  "date": "2026-08-22",
+  "title": "河北康保大白菜蘸甲醛保鲜",
+  "brands": [],
+  "category": "农药兽药",
+  "region": "河北张家口康保县",
+  "summary": "网传视频显示康保县屯垦镇部分收购商在装车前将大白菜浸入甲醛溶液保鲜，部分运往江苏宿迁、安徽合肥。康保县确认视频属实、属违法行为；国务院食安办等部门要求全国排查易腐蔬菜。",
+  "harm": "",
+  "outcome": "警方对涉事人员和车辆采取法律措施，追溯流向",
+  "sources": [
+   {
+    "title": "China Daily: China probes distribution of tainted cabbage",
+    "url": "https://www.chinadaily.com.cn/a/202608/24/WS6a8b8bd545ce1d0de951f116.html"
+   },
+   {
+    "title": "BBC News: China probes use of formaldehyde to keep cabbages fresh",
+    "url": "https://www.bbc.com/news/articles/cy9ze48l2yeo"
+   }
+  ]
+ },
+ {
+  "id": "2026-harbin-dying-pigs",
+  "date": "2026-12-11",
+  "title": "哈尔滨屠宰销售濒死病猪肉",
+  "brands": [
+   "哈尔滨福润食品",
+   "华康肉制品"
+  ],
+  "category": "肉类",
+  "region": "黑龙江哈尔滨（流向吉林、山东）",
+  "summary": "澎湃新闻暗访三个多月，揭露哈尔滨猪贩低价收购濒死病猪，换假耳标送入福润食品等定点屠宰场；送检猪肝检出二类动物疫病病毒核酸。8月18日至12月1日福润向山东三家企业发出917.4吨猪胴体。",
+  "harm": "",
+  "outcome": "国务院食安办挂牌督办；60人被采取刑事强制措施，15人批捕，5人被留置",
+  "sources": [
+   {
+    "title": "维基百科：哈尔滨屠宰销售濒死猪肉事件",
+    "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B1%A0%E5%AE%B0%E9%94%80%E5%94%AE%E6%BF%92%E6%AD%BB%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6"
+   },
+   {
+    "title": "BBC News: China detains 60 people in diseased pork scandal",
+    "url": "https://www.bbc.com/news/articles/cmy00ny6dre9o"
+   }
+  ]
+ },
+ {
+  "id": "2026-manzhouli-gerile-unquarantined-beef",
+  "date": "2026-11-30",
+  "title": "满洲里格日勒兄弟食品7次购进未经检疫牛肉制售牛肉干被罚85万余元并吊销许可证",
+  "brands": [
+   "格日勒兄弟"
+  ],
+  "category": "肉类",
+  "region": "内蒙古呼伦贝尔满洲里",
+  "summary": "2026年11月30日，国家企业信用信息公示系统公示满市监处罚〔2026〕241号行政处罚决定书。满洲里市市场监督管理局查明：满洲里市格日勒兄弟食品有限责任公司于2025年8月2日至2026年2月14日，在红楼街早市从王某侠处购进未经检疫牛肉7次，通过微信转账和银行卡支付共57018元；进货时未查验对方营业执照，也未索取进货票据及检验检疫证明。该企业自述所购牛肉全部用于制作牛肉干并已全部销售。公安移交线索显示，其牛肉来自申某成为首的专门收购病死、伤残等各类牲畜的犯罪团伙。",
+  "harm": "货值57018元的未经检疫牛肉全部制成牛肉干售出，无法提供销售去向及数量记录",
+  "outcome": "警告；没收违法所得57018元；罚款855270元（货值15倍）；吊销食品生产许可证",
+  "sources": [
+   {
+    "title": "澎湃新闻（中国食品安全网）：企业从收购病死、伤残牲畜的团伙处购进未经检疫牛肉 制售牛肉干",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34774580"
+   }
+  ]
+ },
+ {
+  "id": "2026-05-henan-anhui-egg-vetdrug",
+  "date": "2026-05-13",
+  "title": "河南、安徽多批次鸡蛋兽药残留严重超标",
+  "brands": [],
+  "category": "蛋类",
+  "region": "河南、安徽",
+  "summary": "河南省市场监管局2026年第10至12期抽检通告：汝南县一超市鲜鸡蛋检出多西环素1.40×10³μg/kg（限值≤10，约140倍），叠加氟苯尼考364μg/kg、甲砜霉素、地克珠利超标；安阳县一门市部红皮鸡蛋多西环素244μg/kg；镇平县一购物中心鸡蛋检出不得检出的甲硝唑。安徽省市场监管局5月13日通报当涂县一超市鸡蛋检出禁用的地美硝唑210μg/kg。",
+  "harm": "多西环素最高约超标140倍；检出产蛋期禁用及不得检出药物",
+  "outcome": "属地市场监管部门责令下架召回、立案核查",
+  "sources": [
+   {
+    "title": "鸡病专业网（转河南、山东、安徽市场监管局通告）",
+    "url": "https://www.jbzyw.com/view/503984"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-yongzhou-qiyang-egg-sulfonamide",
+  "date": "2026-12-02",
+  "title": "湖南祁阳鲜鸡蛋磺胺类兽药超标353.8倍",
+  "brands": [],
+  "category": "蛋类",
+  "region": "湖南永州祁阳",
+  "summary": "永州市市场监管局公布食用农产品专项整治典型案例：祁阳市监管局2026年2月3日抽检某公司销售的鲜鸡蛋，甲氧苄啶实测320μg/kg，超标31倍；磺胺类（总量）实测3547.53μg/kg，超标353.8倍。涉案鸡蛋220公斤，当事人未履行进货查验义务。",
+  "harm": "磺胺类超标353.8倍，甲氧苄啶超标31倍",
+  "outcome": "责令改正，罚款4万元",
+  "sources": [
+   {
+    "title": "永州市市场监督管理局：食用农产品专项整治典型案例",
+    "url": "http://amr.yzcity.gov.cn/amr/0202/202612/7f2dc310218b497e8b03b5e7d0ff071c.shtml"
+   },
+   {
+    "title": "新湖南：永州公布5起食用农产品专项整治典型案例",
+    "url": "https://www.hunantoday.cn/news/xhn/202612/34423788.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-hejin-egg-doxycycline",
+  "date": "2026-12-07",
+  "title": "山西河津饭店鸡蛋多西环素超标196倍",
+  "brands": [
+   "金汤山庄"
+  ],
+  "category": "蛋类",
+  "region": "山西运城河津",
+  "summary": "河津市市场监管局2026年第四期抽检公告显示，樊村镇金汤山庄的鸡蛋（2026年9月抽检）检出多西环素1961.0μg/kg，限值≤10μg/kg，超标196倍。多西环素为产蛋期禁用兽药。新京报追问时，市场监管和农业农村执法部门均称尚未收到线索移交材料。",
+  "harm": "多西环素超标196倍",
+  "outcome": "9月抽检、12月才公告；截至12月11日溯源线索未移交",
+  "sources": [
+   {
+    "title": "中国质量新闻网：河津市市场监管局2026年抽检公告（第四期）",
+    "url": "https://www.cqn.com.cn/ms/content/2026-12/08/content_9184430.htm"
+   },
+   {
+    "title": "新浪财经（新京报）：超标196倍，山西河津一饭店鸡蛋被检出多西环素超标",
+    "url": "https://finance.sina.com.cn/wm/2026-12-12/doc-inkcuwvc4777852.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2026-shanghai-water-dyed-croaker-yellow-powder",
+  "date": "2026-12-26",
+  "title": "上海水产摊贩用工业染料“黄粉”给黄鱼染色 记者50元买到20袋纯度92.8%碱性橙Ⅱ",
+  "brands": [],
+  "category": "水产",
+  "region": "上海",
+  "summary": "看看新闻Knews记者接到爆料后调查一个多月：在水产区发现一名不摆摊的老太不断有熟客上门，记者以买家身份花50元从她手中买到20袋“黄粉”；实验显示，黄鱼在“黄粉”溶液中泡8至10分钟就变得金灿灿，水冲、纸擦都不褪色。经第三方机构检测，这种“黄粉”是纯度92.8%的工业染料碱性橙Ⅱ，中国农业大学副教授朱毅介绍，碱性橙Ⅱ是工业染色剂，食品中一旦检出就属于非法添加，急性接触后可能出现灼烧感、恶心、呕吐等症状；摊贩用它染色是为了让黄鱼显得更新鲜、吸引顾客。记者追踪发现，购买“黄粉”的人来自多个菜场和沿街商铺，都以水产生意为主；记者随机在这些摊位购买黄鱼送检，从某水产店铺买来的样本中检出碱性橙Ⅱ。",
+  "harm": "记者50元购得20袋“黄粉”（纯度92.8%碱性橙Ⅱ）；随机送检的水产店铺黄鱼样本检出碱性橙Ⅱ，报道未披露受害人数",
+  "outcome": "记者将线索反映给市场监管部门后，执法人员立即对相关店铺突击检查，并对在售黄鱼取样送检，检测正在进行中；监管部门表示，一旦发现违法添加将严厉查处，涉及犯罪的移交公安部门处理",
+  "sources": [
+   {
+    "title": "看看新闻Knews（网易转载）：黄鱼越黄越新鲜？当心是工业染料染的！",
+    "url": "https://www.163.com/dy/article/LF41ACCA0514EGPO.html"
+   }
+  ]
+ },
+ {
+  "id": "2024-spc-11-vendors-dyed-croaker-yellow-powder",
+  "date": "2024-09-25",
+  "title": "两高发布危害食用农产品安全典型案例：上海28名商贩用“黄粉”染色小黄鱼 11人被判刑",
+  "brands": [],
+  "category": "水产",
+  "region": "上海",
+  "summary": "最高人民法院、最高人民检察院2024年9月25日联合发布危害食用农产品安全犯罪4件典型案例。其中陈某辉等生产、销售有毒、有害食品案：2022年1月，上海市公安机关联合市场监督管理局开展生产、销售有毒、有害食品清查整治专项行动，查获陈某辉等28名经营小黄鱼的个体工商户；他们为提升小黄鱼外观鲜度、增加销量，明知“黄粉”被禁止在食品中添加，仍使用“黄粉”溶液将小黄鱼浸泡染色后对外销售。市场监管部门在陈某辉店铺查获染色小黄鱼54.41千克，在其他涉案人员处查获染色小黄鱼115.167千克、“黄粉”744克、“黄粉”溶液15桶，经检验均检出国家禁止在食品中添加的碱性橙Ⅱ成分。",
+  "harm": "查获染色小黄鱼54.41千克及115.167千克、“黄粉”744克、“黄粉”溶液15桶",
+  "outcome": "上海铁路运输法院以生产、销售有毒、有害食品罪判处陈某辉等11名被告人一年至六个月不等有期徒刑、适用缓刑，并处4000元至1000元不等罚金；另17人因犯罪情节轻微被不起诉；11人通过刑事附带民事公益诉讼及诉前磋商承担惩罚性赔偿并公开赔礼道歉",
+  "sources": [
+   {
+    "title": "光明网：用“黄粉”浸泡小黄鱼对外销售 11名商贩被判刑并处罚金",
+    "url": "https://legal.gmw.cn/2024-09/25/content_37582154.htm"
+   }
+  ]
+ },
+ {
+  "id": "2023-hangzhou-shangcheng-dyed-croaker-alkaline-orange",
+  "date": "2023-01-19",
+  "title": "杭州上城警方捣毁3处染色黄鱼销售窝点 查扣80余斤、刑拘1人",
+  "brands": [],
+  "category": "水产",
+  "region": "浙江杭州上城",
+  "summary": "杭州上城区公安分局接到市场监管部门线索后对辖区水产商铺全面排查，抽样检验发现3家水产商铺售卖的小黄鱼中检出国家禁止在食品中添加的碱性橙Ⅱ成分。警方锁定销售窝点和浸泡窝点后，于1月12日清晨5时收网，捣毁销售毒鱼窝点3处、浸泡窝点2处，现场查扣染色黄鱼80余斤，抓获犯罪嫌疑人3名。据嫌疑人供述，只需在大量清水中滴上几滴“黄粉”，把放置时间较长的小黄鱼放进去浸泡，两三分钟就能变成鲜黄亮泽的“新鲜”小黄鱼。",
+  "harm": "查扣染色黄鱼80余斤；抽检发现3家水产商铺小黄鱼含碱性橙Ⅱ",
+  "outcome": "捣毁销售毒鱼窝点3处、浸泡窝点2处；抓获犯罪嫌疑人3名，其中1人被刑事拘留",
+  "sources": [
+   {
+    "title": "澎湃新闻：杭州警方捣毁染色黄鱼窝点：用有毒“黄粉”浸泡，一人被刑拘",
+    "url": "https://www.thepaper.cn/newsDetail_forward_21628676"
+   }
+  ]
+ },
+ {
+  "id": "2022-chongming-dyed-croaker-yellow-powder",
+  "date": "2022-08-04",
+  "title": "上海崇明一水产经营部给小黄鱼“涂色”检出碱性橙Ⅱ 移送公安",
+  "brands": [
+   "崇明区某水产经营部"
+  ],
+  "category": "水产",
+  "region": "上海崇明",
+  "summary": "上海市市场监管局通报：2022年3月，崇明区市场监管局在监督检查中发现某水产经营部对外销售的小黄鱼颜色浓艳、均匀，用纸巾擦拭白纸变黄，用水冲洗小黄鱼有“褪色”现象，疑似非法添加“黄粉”，执法人员在经营者挎包内查出“黄粉”20克。经检验，上述小黄鱼和“黄粉”均检出食品中不得添加的非食用物质“碱性橙Ⅱ”成分。",
+  "harm": "查获“黄粉”20克；所售小黄鱼检出碱性橙Ⅱ",
+  "outcome": "崇明区市场监管局依法对问题小黄鱼及“黄粉”采取强制措施并送检，以涉嫌销售有毒有害食品罪将违法犯罪线索移送公安部门追究刑事责任",
+  "sources": [
+   {
+    "title": "中国质量新闻网：【案说】给小黄鱼“涂色”？切勿以身试法",
+    "url": "https://www.cqn.com.cn/ms/content/2022-08/04/content_8848078.htm"
+   }
+  ]
+ },
+ {
+  "id": "2022-jiaojiang-dyed-croaker-huangzhi",
+  "date": "2022-08-01",
+  "title": "台州椒江一商贩用工业染料“黄栀”染色黄花鱼 被判7个月并禁业3年",
+  "brands": [],
+  "category": "水产",
+  "region": "浙江台州椒江",
+  "summary": "台州市椒江区人民法院审结一起用工业染料染色黄花鱼案：椒江某菜场水产品销售商王某2021年7月看到路边摊贩给黄花鱼“染色”，得知其用的是俗称“黄栀”的碱性橙Ⅱ后，按对方传授的方法给品相不好的黄花鱼染色；2022年1月28日市场监管部门突击检查，当场查获其存放的“黄栀”及兑水后的“黄栀”染液。经抽样检测，其摊位售卖的1.105千克黄花鱼检出碱性橙2成分，含量达0.2毫克/千克。",
+  "harm": "抽检1.105千克黄花鱼检出碱性橙2，含量0.2毫克/千克",
+  "outcome": "王某犯生产、销售有毒、有害食品罪，被判处有期徒刑7个月、罚金5000元，并禁止自刑罚执行完毕之日或假释之日起3年内从事食品生产、销售等相关职业",
+  "sources": [
+   {
+    "title": "浙江在线（台州市椒江区人民法院）：究竟干了什么？浙江有人卖海鲜被判刑",
+    "url": "https://zjnews.zjol.com.cn/zjnews/202208/t20220801_24598364.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2022-huangyan-dyed-croaker-alkaline-orange",
+  "date": "2022-06-27",
+  "title": "台州黄岩一摊贩给不新鲜的小黄鱼“化妆” 检出碱性橙Ⅱ移送公安",
+  "brands": [],
+  "category": "水产",
+  "region": "浙江台州黄岩",
+  "summary": "中国消费者报报道：台州市黄岩区市场监管局根据举报线索，对商贩李某在头陀镇道头便民疏导点的临时摊位进行检查，在其电动三轮车上发现两个装有黄色液体的饮料瓶。经台州市食品检验检测中心检验，黄色液体为碱性橙Ⅱ，其所销售的小黄鱼中也检出该物质。李某承认因小黄鱼滞销、害怕影响卖相，为了减少损失，对不新鲜的小黄鱼“化妆”提升销量。",
+  "harm": "销售的小黄鱼及染液均检出碱性橙Ⅱ",
+  "outcome": "违反《食品安全法》第三十四条第一款，案件已移送公安机关",
+  "sources": [
+   {
+    "title": "中国消费者报：用工业染料给小黄鱼染色“美颜” 浙江台州一商贩被查",
+    "url": "https://zxb.ccn.com.cn/html/zxb/20220627/114689.html"
+   }
+  ]
+ },
+ {
+  "id": "2019-luqiao-huang-wenguo-dyed-croaker",
+  "date": "2020-03-13",
+  "title": "台州路桥黄文国销售碱性橙Ⅱ染色黄花鱼 3.14千克被扣押后移送公安",
+  "brands": [
+   "黄文国"
+  ],
+  "category": "水产",
+  "region": "浙江台州路桥",
+  "summary": "台州市监部门2019年度典型案例：2019年8月24日，路桥区市场监管局根据线索检查路桥某菜市场销售水产品的摊位，发现黄文国销售的黄花鱼（俗称鲛鲛鱼）有“染色”嫌疑，当场扣押3.14千克。经查，黄文国明知购进的鱼被染色，仍销售经法定鉴定部门检测含碱性橙Ⅱ的黄花鱼。",
+  "harm": "扣押染色黄花鱼3.14千克",
+  "outcome": "涉嫌构成犯罪，移送路桥区公安分局立案查处",
+  "sources": [
+   {
+    "title": "浙江在线台州频道：防不胜防！台州市监部门2019年度典型案例大合集",
+    "url": "https://tz.zjol.com.cn/tzxw/202003/t20200313_11773760.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2026-guangshui-pork-as-braised-beef",
+  "date": "2026-12-26",
+  "title": "央视曝光湖北广水一超市39.9元一斤“卤牛腱子”实为纯猪肉 商家被行政处罚",
+  "brands": [],
+  "category": "肉类",
+  "region": "湖北广水",
+  "summary": "2026年12月26日央视财经、央视新闻曝光：湖北省广水市一家超市的卤肉摊把“卤牛腱子，一斤只卖39块9”的特价牌摆在最显眼的位置，引起广水市市场监管人员的警觉。市场监管人员发现，市场卤牛腱子价格一般在每斤60到80元，这家店却标价39.9元一斤，只有正常价格的一半左右；进货单显示，商家购进鲜牛腱子肉总价2600元、数量60斤，折合每斤约43元，卤好后只卖39.9元，比鲜牛腱子进货价还低3元多。最终检测确认：这就是一块纯猪肉，不含牛肉成分。报道同时提到，12月18日市场监管总局发布《食品补充检验方法 牛羊肉及其制品中猪鸭鸡源性成分的测定》，破解肉制品的定量检测难题：针对牛羊肉制品中的猪、鸭、鸡源性成分，羊肉卷、牛肉饼、卤牛肉等品类都可以精准测算出实际占比，可准确检出牛羊肉及其制品中猪鸭鸡成分的具体含量，有效区分人为故意投料掺假和生产销售环节污染。",
+  "harm": "涉事“卤牛腱子”以39.9元/斤销售，仅为市场价（每斤60至80元）一半左右，比鲜牛腱子进货价（约43元/斤）还低3元多；报道未披露销售数量、销售金额及受害消费者人数",
+  "outcome": "执法人员依法对商家作出行政处罚，下架售假商品，召回问题产品；报道未披露商家名称、具体处罚种类及罚款金额",
+  "sources": [
+   {
+    "title": "环球网（来源：央视新闻、央视财经）：售价比进价还低，央视曝光“39.9元一斤卤牛腱子”：纯猪肉，不含牛肉成分；商家被行政处罚",
+    "url": "https://society.huanqiu.com/article/4UaTyFQwsDE"
+   },
+   {
+    "title": "澎湃新闻·澎湃号（来源：央视财经）：央视曝光假卤牛肉：湖北一超市39.9元一斤卤牛腱子竟是纯猪肉，进货单价格比售价还高，商家被依法行政处罚",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34793647"
+   },
+   {
+    "title": "中新网（来源：央视新闻客户端）：市场监管总局发布牛羊肉及其制品中猪鸭鸡成分定量检验方法",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751046.shtml"
+   },
+   {
+    "title": "市场监管总局：关于发布《牛羊肉及其制品中猪鸭鸡源性成分的测定》食品补充检验方法的公告（2026年12月17日）",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_ce80fb813e294aba8ae826471c802a7f.html"
+   }
+  ]
+ },
+ {
+  "id": "2016-shenyang-watered-beef",
+  "date": "2016-12-28",
+  "title": "沈阳康平两起注水牛肉案宣判 11名案犯被判刑",
+  "brands": [],
+  "category": "肉类",
+  "region": "辽宁沈阳康平（屠宰地在抚顺）",
+  "summary": "康平县人民法院2016年12月通报两起注水牛肉案：2015年10月至12月，抚顺两家屠宰场经营者分别用水泵、水管将地下水注入刚屠宰牛的颈静脉增重，其中一人还在水中加淀粉；一人屠宰约250头牛注水销售75万余元，一人注水100余头牛销售34万余元。2015年12月14日警方在注水牛肉运往沈阳途中截获，国家肉类食品质量监督检验中心检验水分超标。",
+  "harm": "注水牛肉水分超标，涉案销售金额逾百万元",
+  "outcome": "小新、小万、王某等11人犯生产、销售伪劣产品罪，分别被判处有期徒刑七年六个月至一年不等，并处罚金40万元至6万元不等",
+  "sources": [
+   {
+    "title": "沈阳晚报（红网转载）：沈阳：故意在屠宰的牛肉中注水加淀粉 11名案犯被判刑",
+    "url": "https://zt.rednet.cn/c/2016/12/28/4175876.htm"
+   }
+  ]
+ },
+ {
+  "id": "2018-hangzhou-watered-beef",
+  "date": "2018-12-27",
+  "title": "杭州“10·26”注水牛肉案终审 73名涉案人员获刑",
+  "brands": [],
+  "category": "肉类",
+  "region": "浙江杭州",
+  "summary": "2015年11月，杭州市公安局在市场监管局配合下破获“10·26”注水牛肉案，捣毁3个注水窝点，抓获涉案人员73名，查获注水牛肉逾14吨、被注水活牛100余头，涉案金额3000多万元。2018年11月27日杭州市中级人民法院终审宣判，主要犯罪嫌疑人被判处7年至9年有期徒刑。",
+  "harm": "查获注水牛肉逾14吨、被注水活牛100余头，涉案金额3000多万元",
+  "outcome": "主要犯罪嫌疑人被判处7年至9年有期徒刑，罚金总额350余万元",
+  "sources": [
+   {
+    "title": "钱江晚报（浙江在线）：杭州“注水牛肉”案历时三年终审宣判 涉案人员73名",
+    "url": "https://cs.zjol.com.cn/zjbd/hz16503/201812/t20181227_9094395.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2019-loudi-watered-beef",
+  "date": "2019-01-29",
+  "title": "湖南娄底特大注水牛肉案宣判 19人获刑",
+  "brands": [],
+  "category": "肉类",
+  "region": "湖南娄底娄星区",
+  "summary": "娄星区人民法院2019年1月29日公开宣判：2015年2月至2017年4月，肖平辉等19人分3伙在娄星区租场地宰杀活牛，将自来水通过牛心脏、血管注入全身，再把注水牛肉运到娄底城区观化市场、中兴市场、民营市场等地销售，涉案金额1000余万元。",
+  "harm": "涉案金额1000余万元",
+  "outcome": "19人犯生产、销售伪劣产品等罪，被判处1年3个月至15年不等有期徒刑，并处罚金10万元至550万元",
+  "sources": [
+   {
+    "title": "新华社（澎湃新闻）：湖南特大产销注水牛肉案：19人获刑，罚金最高550万元",
+    "url": "https://www.thepaper.cn/newsDetail_forward_2922671"
+   }
+  ]
+ },
+ {
+  "id": "2019-sanquan-african-swine-fever",
+  "date": "2019-02-18",
+  "title": "三全灌汤水饺在湘甘抽检非洲猪瘟病毒核酸阳性",
+  "brands": [
+   "三全"
+  ],
+  "category": "肉类",
+  "region": "湖南湘西、甘肃酒泉（生产地河南）",
+  "summary": "2019年2月，媒体披露三全灌汤水饺在湖南湘西、甘肃酒泉抽检疑似非洲猪瘟病毒核酸阳性，涉及20190113H、20181111H、20181129H三个批次。三全食品2月18日公告称已第一时间从各销售渠道封存疑似批次灌汤水饺24127件、价值217.14万元，拟无害化销毁；市场监管总局、农业农村部要求企业追溯猪肉原料来源并派出联合督查组。",
+  "harm": "封存疑似批次灌汤水饺24127件，价值217.14万元",
+  "outcome": "疑似批次产品全部封存并拟无害化销毁；河南省政府派出联合调查组赴湖南、甘肃核查",
+  "sources": [
+   {
+    "title": "经济日报-中国经济网：市场监管总局、农业农村部要求三全等企业立即追溯非洲猪瘟猪肉原料来源",
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/201902/19/t20190219_31515741.shtml"
+   },
+   {
+    "title": "中国经济周刊（中新网）：“猪瘟水饺”到底怎么回事？三全食品一问三不知",
+    "url": "https://www.chinanews.com.cn/sh/2019/02-26/8764685.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2022-mps-watered-beef-wuhu",
+  "date": "2022-09-15",
+  "title": "公安部公布典型案例：安徽芜湖陆某某等制售注水牛肉案",
+  "brands": [],
+  "category": "肉类",
+  "region": "安徽芜湖、铜陵",
+  "summary": "公安部2022年9月15日公布5起打击危害食用农产品安全犯罪典型案例。其中2021年4月芜湖公安机关根据行政主管部门通报线索侦破制售注水牛肉案，抓获犯罪嫌疑人11名，现场查获注水牛肉300余公斤、待屠宰活牛6头；陆某某等团伙在芜湖、铜陵农村自建或租赁屠宰场所，采用宰杀前注水方式加工注水牛肉，累计销售注水牛肉2000余万元。",
+  "harm": "累计销售注水牛肉达2000余万元",
+  "outcome": "抓获犯罪嫌疑人11名，以生产、销售伪劣产品罪追究刑事责任",
+  "sources": [
+   {
+    "title": "公安部网站（中国质量新闻网转载）：公安部公布5起打击危害食用农产品安全犯罪典型案例",
+    "url": "https://www.cqn.com.cn/cj/content/2022-09/15/content_8861130.htm"
+   }
+  ]
+ },
+ {
+  "id": "2024-shaoguan-asf-pork-products",
+  "date": "2024-03-14",
+  "title": "广东始兴查获3.764吨非洲猪瘟阳性猪副产品",
+  "brands": [],
+  "category": "肉类",
+  "region": "广东韶关始兴",
+  "summary": "2022年2月，段某采购3.764吨未经检验检疫、无相关证件和标签的猪脚、猪舌、猪肚、猪大肠等猪副产品，运往省外途经韶关市始兴县马市镇高速路口时被查获；检测显示该批次猪脚、猪舌、猪肚非洲猪瘟病毒核酸检测结果阳性，属不符合安全标准食品。始兴县检察院提起刑事附带民事公益诉讼。",
+  "harm": "3.764吨猪副产品非洲猪瘟病毒核酸阳性",
+  "outcome": "段某被判处有期徒刑七个月、罚金4万元，赔偿无害化处置费用18627元，并在市级以上媒体公开赔礼道歉",
+  "sources": [
+   {
+    "title": "始兴县人民检察院：以案释法|竟敢贩卖病死猪副产品捞“黑心钱”，难逃法网",
+    "url": "https://jcy.sg.gov.cn/bmpdlm/sxxrmjcy/xw_6296/xinwen/202403/t20240314_921195.html"
+   }
+  ]
+ },
+ {
+  "id": "2024-xingren-dead-pigs",
+  "date": "2024-08-27",
+  "title": "贵州兴仁王某收购病死猪加工销售被判三年",
+  "brands": [],
+  "category": "肉类",
+  "region": "贵州黔西南兴仁",
+  "summary": "兴仁市农业农村局2023年8月4日在百德镇王某家中查获其屠宰、经营死因不明动物及动物产品1417.3公斤。经查，2021年7月以来王某多次以每头20元至200元从周边村民处购买病、死猪，加工分割后将猪瘦肉、排骨、猪脚销给刘某，销售金额16.1192万元。",
+  "harm": "查获死因不明动物产品1417.3公斤，销售金额16.1192万元",
+  "outcome": "王某犯生产、销售不符合安全标准的食品罪，被判处有期徒刑三年，并处罚金32.2384万元，缴纳惩罚性赔偿金16.1192万元",
+  "sources": [
+   {
+    "title": "贵州广播电视台：判处有期徒刑3年，罚金32万多元！兴仁市首例违法生产、经营死因不明动物产品案件判了",
+    "url": "https://www.gzstv.com/a/c82c50f3a9eb42afb728d5c5dcdcffa5"
+   }
+  ]
+ },
+ {
+  "id": "2025-hangzhou-duck-as-beef-mutton",
+  "date": "2025-02-20",
+  "title": "杭州上城一烧烤店鸭肉串冒充牛羊肉串被罚",
+  "brands": [],
+  "category": "肉类",
+  "region": "浙江杭州上城",
+  "summary": "杭州上城区市场监管局根据公安移送线索检查笕桥区域某烧烤店，经浙江省检验检疫科学技术研究院检验，其售卖的“牛肉串”检出鸭DNA、未检出牛DNA，“羊肉串”检出鸭DNA、未检出羊DNA；当事人明知主要原料是鸭肉，仍标注为牛肉串、羊肉串销售。",
+  "harm": "涉案肉串已全部销售，违法所得35041.67元",
+  "outcome": "没收违法所得35041.67元，并处罚款35041.67元",
+  "sources": [
+   {
+    "title": "每日商报（上城新闻网）：牛肉串羊肉串竟然都是鸭肉串 杭州上城一烧烤店被查处",
+    "url": "https://www.hzsc.com.cn/content/content_9773429.html"
+   }
+  ]
+ },
+ {
+  "id": "2025-beijing-duck-as-beef-mutton",
+  "date": "2025-10-19",
+  "title": "北京曝光第六批制售假劣肉制品案例：鸭肉串冒充手把牛羊肉串",
+  "brands": [
+   "鑫阁玮顺"
+  ],
+  "category": "肉类",
+  "region": "北京石景山",
+  "summary": "北京市市场监管局2025年10月19日公布第六批制售假劣肉制品和农村假冒伪劣食品专项行动典型案例：石景山区市场监管局根据食品安全抽检监测线索检查北京鑫阁玮顺餐饮管理有限公司，发现其采购的“洋肉小串”“汼肉小串”主要原料均为鸭肉，却分别制成手把羊肉小串、手把牛肉小串销售，构成经营掺假掺杂的食品。",
+  "harm": "以鸭肉冒充牛羊肉串销售",
+  "outcome": "没收违法食品原料、没收违法所得并处罚款",
+  "sources": [
+   {
+    "title": "北京市市场监督管理局：公布第六批制售假劣肉制品和农村假冒伪劣食品专项行动典型案例",
+    "url": "https://scjgj.beijing.gov.cn/zwxx/scjgdt/202510/t20251020_4231440.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-315-bleached-chicken-feet",
+  "date": "2026-03-15",
+  "title": "央视3·15曝光“漂白鸡爪”：双氧水浸泡、车间脏乱",
+  "brands": [
+   "蜀福香",
+   "明扬食品",
+   "曾巧食品",
+   "乖媳妇"
+  ],
+  "category": "肉类",
+  "region": "四川成都、重庆",
+  "summary": "2026年央视3·15晚会曝光川渝地区鸡爪加工乱象：成都明扬食品生产车间臭气弥漫、污水淤积，鸡爪直接裸露堆放在地面甚至被工人踩踏后继续使用；工厂用双氧水（过氧化氢）漂白鸡爪，而国家规定鸡爪加工过程中不能使用双氧水，长期食用可致口腔黏膜损伤、肝肾功能损害。",
+  "harm": "长期食用双氧水浸泡食品可致口腔黏膜损伤、肝肾功能损害",
+  "outcome": "重庆对曾巧食品立案调查、扣押涉案产品并督促召回；成都对蜀福香、明扬食品等3家企业责令停产停业并查封产品原料",
+  "sources": [
+   {
+    "title": "中新社：“3·15晚会”曝光完整名单",
+    "url": "https://www.chinanews.com/cj/2026/03-15/10587296.shtml"
+   },
+   {
+    "title": "澎湃新闻：3·15晚会曝光名单全记录：漂白鸡爪、三无神药……",
+    "url": "https://www.thepaper.cn/newsDetail_forward_32774212"
+   },
+   {
+    "title": "央视新闻：涉“漂白鸡爪”“万能神药”等 3·15晚会后多地连夜通报：查处涉事企业",
+    "url": "https://news.cctv.com/2026/03/16/ARTILIvTox3kje2TCiqsUSCS260316.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2026-rongxian-watered-beef",
+  "date": "2026-11-04",
+  "title": "四川荣县注水牛肉案四人获刑并被终身禁业",
+  "brands": [],
+  "category": "肉类",
+  "region": "四川自贡荣县",
+  "summary": "四川省市场监管局2026年11月4日公布第二批制售假劣肉制品典型案例：荣县汪某甲、罗某自2023年租用场地私设屠宰场，2024年5月起对活牛注水后屠宰销售，销售金额464185元、获利46400元；2024年11月4日突击抽检检出牛肉水分超标。2026年1月20日荣县人民法院以生产、销售伪劣产品罪判处四人有期徒刑并适用缓刑、并处罚金。",
+  "harm": "销售注水牛肉464185元，违法获利46400元",
+  "outcome": "四人被判刑并处罚金；2026年5月27日被处以终身不得从事食品生产经营管理工作，列入严重违法失信名单",
+  "sources": [
+   {
+    "title": "自贡网：生产、销售注水牛肉 荣县四人获刑并终身禁业",
+    "url": "https://www.zgm.cn/content/6aeb0faf7cc27"
+   },
+   {
+    "title": "中国质量新闻网：四川公布制售假劣肉制品典型案例（第二批）",
+    "url": "https://www.cqn.com.cn/ms/content/2026-11/04/content_9179441.htm"
+   }
+  ]
+ },
+ {
+  "id": "2025-315-water-retention-shrimp",
+  "date": "2025-03-15",
+  "title": "央视3·15曝光“保水虾仁”：超量添加磷酸盐、包冰增重",
+  "brands": [
+   "尚方舟",
+   "中青海洋水产",
+   "宝辉水产",
+   "良基冷冻食品",
+   "鲜知肴",
+   "渔趣多",
+   "海创源"
+  ],
+  "category": "其他",
+  "region": "广东湛江、江苏连云港、盐城",
+  "summary": "2025年央视3·15晚会曝光多家冷冻虾仁企业超量添加复合磷酸盐保水剂并包冰增重，成品配料表仅标虾仁和水。检测显示湛江宝辉水产冻虾仁磷酸盐总量7.57克/公斤（超标51.4%），良基冷冻食品12.5克/公斤（超标145%）；中青海洋水产称100斤虾仁泡后可达124斤，包冰最高70%。",
+  "harm": "磷酸盐最高超标145%，包冰最高可达70%",
+  "outcome": "湛江4家涉事企业合计被罚超800万元并吊销食品生产许可证；江苏3家涉事企业产品被查封、下架、召回",
+  "sources": [
+   {
+    "title": "央视网：3·15晚会丨“保水虾仁”，浮出水面！1斤虾仁7两冰",
+    "url": "https://news.cctv.com/2025/03/15/ARTIGLl4ATq4NUb3iyzWweur250315.shtml"
+   },
+   {
+    "title": "澎湃新闻：央视315晚会曝光“保水虾仁”后，湛江4家涉事企业被罚超800万元",
+    "url": "https://www.thepaper.cn/newsDetail_forward_30778782"
+   }
+  ]
+ },
+ {
+  "id": "2006-red-heart-duck-egg-sudan",
+  "date": "2006-11-13",
+  "title": "河北“红心”咸鸭蛋检出苏丹红Ⅳ号",
+  "brands": [
+   "白洋淀国华禽蛋加工厂"
+  ],
+  "category": "蛋类",
+  "region": "河北石家庄平山、井陉（销往北京）",
+  "summary": "2006年11月13日央视《每周质量报告》曝光：石家庄平山县、井陉县部分养鸭场在饲料中添加含工业染料苏丹红Ⅳ号的“红药”，鸭蛋腌制成所谓白洋淀特产“红心”咸鸭蛋，经北京大洋路市场直销点和北京万聚兴业商贸公司销往物美超市8家门店。检测显示“红药”含苏丹红Ⅳ号46.5%，鸭蛋样品最高检出0.137mg/kg。",
+  "harm": "鸭蛋样品检出苏丹红Ⅳ号最高0.137mg/kg",
+  "outcome": "北京暂停销售所有河北产红心鸭蛋、暂扣1158.7公斤；质检总局部署全国鸭蛋、鸡蛋苏丹红专项检查；河北安新、井陉等地开展排查查处",
+  "sources": [
+   {
+    "title": "央视国际（新京报）：[视频]“红心”鸭蛋的秘密",
+    "url": "http://news.cctv.com/china/20061113/100154.shtml"
+   },
+   {
+    "title": "中新网：河北养鸭场饲料添加苏丹红 所产红心蛋销往北京",
+    "url": "http://www.chinanews.com.cn/jk/news/2006/11-13/819429.shtml"
+   },
+   {
+    "title": "央视网：[每周质量报告]苏丹红造出“红心”鸭蛋",
+    "url": "http://news.cctv.cn/society/20061113/100311.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2013-nanchang-industrial-copper-sulfate-century-egg",
+  "date": "2013-06-14",
+  "title": "江西南昌皮蛋加工厂用工业硫酸铜腌制“毒皮蛋”",
+  "brands": [
+   "强盛禽蛋加工厂",
+   "中华禽蛋加工厂"
+  ],
+  "category": "蛋类",
+  "region": "江西南昌县",
+  "summary": "2013年6月14日央视《朝闻天下》曝光南昌县向塘镇强盛禽蛋加工厂、八一乡中华禽蛋加工厂等用工业硫酸铜腌制皮蛋以缩短腌制周期（约一个月出缸），工业硫酸铜含铅、砷、镉等有毒有害元素；当地业内称加工厂普遍使用，而全国当时尚无获批生产食品添加剂硫酸铜的企业。",
+  "harm": "工业硫酸铜含铅、砷、镉等有毒有害元素，用于食品加工可致重金属超标",
+  "outcome": "南昌县30家有生产许可证的皮蛋加工企业停产，无证企业排查取缔；江西全省开展皮蛋制品专项整治，要求问题皮蛋下架",
+  "sources": [
+   {
+    "title": "中新网：“毒皮蛋”再引食品安全讨论 江西令问题皮蛋下架",
+    "url": "https://www.chinanews.com.cn/gn/2013/06-16/4931260.shtml"
+   },
+   {
+    "title": "BBC News 中文：江西“毒皮蛋”被曝 香港承诺加强抽查",
+    "url": "https://www.bbc.com/zhongwen/simp/china/2013/06/130615_jiangxi_egg_hk"
+   }
+  ]
+ },
+ {
+  "id": "2019-315-free-range-eggs-carophyll-yellow",
+  "date": "2019-03-15",
+  "title": "央视3·15曝光“化妆”土鸡蛋：笼养鸡加斑蝥黄加深蛋黄",
+  "brands": [
+   "莲田",
+   "神丹",
+   "振堂",
+   "山海农业"
+  ],
+  "category": "蛋类",
+  "region": "湖北仙桃、安陆，河北馆陶、邯郸",
+  "summary": "2019年央视3·15晚会曝光：湖北莲田食品、湖北神丹健康食品、河北馆陶振堂蛋鸡养殖等将笼养鸡蛋包装成“土鸡蛋”“柴鸡蛋”高价销售，并在饲料中添加着色剂斑蝥黄使蛋黄更红；部分企业注册“鲜土”“好土”商标，让消费者误以为是“鲜土鸡蛋”“好土鸡蛋”。",
+  "harm": "普通笼养鸡蛋冒充土鸡蛋，价格高出1至2倍",
+  "outcome": "仙桃、安陆市场监管部门现场查扣莲田产品及标签包装，对神丹涉嫌误导标签先行登记保存；商标局初步认定“鲜土”“好土”商标易致误认，建议宣告无效",
+  "sources": [
+   {
+    "title": "央视网：3·15晚会消费预警：“化妆”出来的土鸡蛋",
+    "url": "https://news.cctv.com/2019/03/15/ARTIDp4RT0ff2av9sEA3UnHL190315.shtml"
+   },
+   {
+    "title": "澎湃新闻：湖北通报315曝光问题处置情况，涉土鸡蛋、辣条和纸尿裤",
+    "url": "https://www.thepaper.cn/newsDetail_forward_3148903"
+   }
+  ]
+ },
+ {
+  "id": "2025-ruian-egg-florfenicol",
+  "date": "2025-03-31",
+  "title": "浙江瑞安抽检：超市鲜鸡蛋氟苯尼考超标",
+  "brands": [],
+  "category": "蛋类",
+  "region": "浙江温州瑞安",
+  "summary": "瑞安市市场监管局2025年第10号“你点我检”食品监督抽检通告：瑞安市董兰超市销售的鲜鸡蛋（2025-02-15）检出氟苯尼考82.7µg/kg，标准限值≤10µg/kg，不符合食品安全国家标准。",
+  "harm": "氟苯尼考82.7µg/kg，超限值8倍多",
+  "outcome": "已责成属地市场监管部门依法查处，要求立即停止销售、下架",
+  "sources": [
+   {
+    "title": "瑞安市市场监督管理局（中国质量新闻网）：瑞安市市场监督管理局“你点我检”食品监督抽检情况的通告（2025年10号）",
+    "url": "https://m.cqn.com.cn/ms/content/2025-04/08/content_9100286.htm"
+   }
+  ]
+ },
+ {
+  "id": "2025-beijing-egg-trimethoprim",
+  "date": "2025-04-03",
+  "title": "北京抽检：超市鲜鸡蛋甲氧苄啶超标近14倍",
+  "brands": [],
+  "category": "蛋类",
+  "region": "北京平谷",
+  "summary": "北京市市场监管局2025年第11期食品安全监督抽检公告：北京国泰平安百货有限公司平谷店的鲜鸡蛋检出甲氧苄啶138µg/kg，标准值<10µg/kg；同批抽检还发现岳各庄农副产品批发市场内“蔚宝见”的猪肉氟苯尼考488µg/kg（标准<300µg/kg）。",
+  "harm": "鲜鸡蛋甲氧苄啶超标近14倍",
+  "outcome": "抽检结果已公布，属地市场监管部门依法开展核查处置",
+  "sources": [
+   {
+    "title": "北京日报：涉北京海底捞、岳各庄批发市场等，最新一期食安抽检公布！",
+    "url": "https://xinwen.bjd.com.cn/content/s67f6471ae4b08edd28f75677.html"
+   }
+  ]
+ },
+ {
+  "id": "2025-fujian-egg-metronidazole-ofloxacin",
+  "date": "2025-05-16",
+  "title": "福建抽检：鸡蛋检出甲硝唑、氧氟沙星及氟苯尼考",
+  "brands": [],
+  "category": "蛋类",
+  "region": "福建南安、泉州",
+  "summary": "福建省市场监管局2025年第20期通告：南安市华耀餐饮服务有限公司采购的鸡蛋（2025-02-18）检出甲硝唑12.3μg/kg（不得检出）、氧氟沙星6.52μg/kg（≤2μg/kg）；北京仟佰佳餐饮管理有限公司泉州经济技术开发区分公司采购的红壳鸡蛋（2025-02-23）检出氟苯尼考46.1μg/kg（≤10μg/kg）。",
+  "harm": "检出产蛋期禁用及不得检出的兽药",
+  "outcome": "属地市场监管部门已开展核查处置，督促下架召回并依法查处",
+  "sources": [
+   {
+    "title": "福建省市场监督管理局（中国质量新闻网）：福建省市场监督管理局2025年第20期食品安全监督抽检信息通告",
+    "url": "https://www.cqn.com.cn/ms/content/2025-05/19/content_9105868.htm"
+   }
+  ]
+ },
+ {
+  "id": "2025-suzhou-egg-enrofloxacin-trimethoprim",
+  "date": "2025-07-29",
+  "title": "安徽宿州抽检：红皮鸡蛋恩诺沙星、甲氧苄啶超标",
+  "brands": [],
+  "category": "蛋类",
+  "region": "安徽宿州埇桥",
+  "summary": "宿州市市场监管局2025年第10期抽检通告：宿州市埇桥区新十佳购物中心销售的散称红皮鸡蛋（2025-06-09）检出恩诺沙星40.1μg/kg（≤10μg/kg）、甲氧苄啶324μg/kg（≤10μg/kg），检验结论不合格。",
+  "harm": "甲氧苄啶超标逾32倍，恩诺沙星超标4倍",
+  "outcome": "已责成属地市场监管部门开展核查处置，依法从严处理",
+  "sources": [
+   {
+    "title": "宿州市市场监督管理局（中国质量新闻网）：安徽省宿州市市场监督管理局食品安全抽检信息通告（2025年第10期）",
+    "url": "https://m.cqn.com.cn/ms/content/2025-08/01/content_9116832.htm"
+   }
+  ]
+ },
+ {
+  "id": "2025-xixian-egg-metronidazole-doxycycline",
+  "date": "2025-11-26",
+  "title": "陕西西咸新区“你点我检”：两批次鸡蛋检出甲硝唑、多西环素、氟苯尼考",
+  "brands": [],
+  "category": "蛋类",
+  "region": "陕西西咸新区",
+  "summary": "西咸新区市场监管局2025年第042号通告：秦汉新城牛文选猪肉店抽检的鸡蛋（2025-10-05）检出甲硝唑不符合食品安全国家标准；中国航油集团陕西石油有限公司抽检的鸡蛋（2025-10-12）检出多西环素、氟苯尼考不符合食品安全国家标准。",
+  "harm": "检出甲硝唑等禁用兽药及多西环素、氟苯尼考超标",
+  "outcome": "已责成各新城分局立即开展处置，下架召回并依法处理",
+  "sources": [
+   {
+    "title": "陕西省西咸新区市场监督管理局：关于2025年第十期食品安全“你点我检”2批次食用农产品不合格的通告（2025年第042号）",
+    "url": "http://www.xixianxinqu.gov.cn/zwgk/fdzdgknr/spypjg/1993574597441167362.html"
+   }
+  ]
+ },
+ {
+  "id": "2025-guangan-salmonella-quail-eggs",
+  "date": "2025-09-26",
+  "title": "四川广安卤鹌鹑蛋检出沙门氏菌致数十人发病 3人获刑",
+  "brands": [],
+  "category": "蛋类",
+  "region": "四川广安广安区",
+  "summary": "广安区法院2025年9月发布典型案例：2020年7月24日，蒋某甲等三人将前一天晚上卤制好的熟鹌鹑蛋用塑料桶盛装，拉到乡镇沿路售卖；7月26日起部分食用者陆续出现呕吐、腹泻、发烧等症状。检测显示卤制地点的鲜鹌鹑蛋、卤水及消费者处熟鹌鹑蛋均检出沙门氏菌。",
+  "harm": "数十人出现食源性疾病",
+  "outcome": "三人犯生产、销售不符合安全标准的食品罪，被判处9个月至1年有期徒刑并处罚金，终身不得从事食品生产经营管理工作",
+  "sources": [
+   {
+    "title": "四川法治报：火锅店回收“地沟油”、卤蛋检出致病菌！广安两起食安案宣判",
+    "url": "https://www.scfzbs.com/sz/202509/83127824.html"
+   }
+  ]
+ },
+ {
+  "id": "2010-qinghai-dongyuan-melamine",
+  "date": "2010-08-20",
+  "title": "青海民和东垣乳品厂用2008年未销毁问题乳粉生产奶粉",
+  "brands": [
+   "东垣"
+  ],
+  "category": "乳制品",
+  "region": "青海海东民和（原料来自河北张北）",
+  "summary": "2010年7月，青海民和县东垣乳制品厂被检出奶粉三聚氰胺严重超标，甘肃送检3份样品三聚氰胺含量215、1397、323mg/kg（超标86至559倍）。全国食品安全整顿办8月20日通报：河北张北县鹿源乳业董事长代文明私藏2008年未销毁问题乳粉48吨，经孙学丰、周忠林销给东垣厂；东垣厂用其中8.575吨掺入其他乳粉生产“东垣牌全脂淡乳粉”，销往江苏、江西、浙江、湖南、河南、辽宁、上海等地。",
+  "harm": "已查封“东垣牌全脂淡乳粉”124.18吨，问题原料三聚氰胺最高超标559倍",
+  "outcome": "东垣厂被责令停止生产经营、吊扣食品生产许可证；厂长刘战峰等6名犯罪嫌疑人被批捕",
+  "sources": [
+   {
+    "title": "新华网（央视网）：全国食品安全整顿办:多地“三聚氰胺”问题乳粉案件已查处",
+    "url": "http://news.cntv.cn/china/20100820/104170.shtml"
+   },
+   {
+    "title": "BBC News 中文：中国三省市再查出百余吨三聚氰胺奶粉",
+    "url": "https://www.bbc.com/zhongwen/simp/china/2010/08/100821_china_melamine_milkpowder"
+   }
+  ]
+ },
+ {
+  "id": "2013-meisuer-fake-milk-powder",
+  "date": "2013-03-28",
+  "title": "“美素丽儿”奶粉被曝非法生产：篡改批号、过期奶粉混装",
+  "brands": [
+   "美素丽儿",
+   "玺乐丽儿"
+  ],
+  "category": "乳制品",
+  "region": "江苏苏州工业园区",
+  "summary": "2013年3月28日央视《每周质量报告》曝光：瑞士玺乐集团中国代理商玺乐丽儿进出口（苏州）有限公司未取得食品生产许可，将未获进口食品卫生证书的欧标奶粉擦除原标识、重新喷码、私印外包装盒后篡改批号销售，并拆封混装奶粉。苏州质监现场查封袋装522189袋、罐装38868罐，货值5000万元；送检17批次仅3批次合格。",
+  "harm": "现场查封货值5000万元，送检17批次仅3批次合格",
+  "outcome": "主要嫌疑人牟骏2013年1月在上海被抓；江苏省责令涉案公司停业整顿，问题奶粉下架封存",
+  "sources": [
+   {
+    "title": "扬子晚报（人民网）：媒体追问“美素丽儿”事件：去年查处后为何没下架",
+    "url": "http://finance.people.com.cn/n/2013/0329/c1004-20958132.html"
+   },
+   {
+    "title": "央视网：[每周质量报告]“美素”奶粉疑云2",
+    "url": "https://tv.cctv.com/2013/03/31/VIDE1364707561853954.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2016-shanghai-counterfeit-formula",
+  "date": "2016-04-09",
+  "title": "上海破获冒牌“雅培”“贝因美”婴幼儿乳粉案 涉1.7万罐",
+  "brands": [
+   "雅培",
+   "贝因美"
+  ],
+  "category": "乳制品",
+  "region": "上海（销往河南、安徽、江苏、湖北）",
+  "summary": "2015年9月上海公安接到雅培报案后破获陈某、潘某团伙冒牌乳粉案：购买低价婴幼儿配方乳粉，装入仿制的“贝因美”“雅培”罐体冒充高价品牌乳粉销售，涉案1.7万余罐、销售额350余万元，销往河南、安徽、江苏、湖北。国务院食安办2016年4月9日通报，尚有3300罐冒牌雅培下落不明。",
+  "harm": "涉案1.7万余罐，销售额350余万元，3300罐下落不明",
+  "outcome": "陈某等6人移送起诉；2017年7月28日上海三中院一审判处陈明江等3人有期徒刑十五年，金谷制罐公司罚金400万元",
+  "sources": [
+   {
+    "title": "新华社（人民网）：国务院食安办回应制售冒牌婴幼儿配方乳粉案件6大焦点",
+    "url": "http://politics.people.com.cn/n1/2016/0409/c1001-28262971.html"
+   },
+   {
+    "title": "财新网：食药监总局：“1.7万罐假冒乳粉”无安全风险",
+    "url": "https://china.caixin.com/2016-04-05/100928310.html"
+   }
+  ],
+  "brand_stat": false,
+  "brand_note": "冒牌乳粉（品牌被冒名），非品牌方产品问题"
+ },
+ {
+  "id": "2017-ximu-expired-ingredients",
+  "date": "2017-11-28",
+  "title": "新疆西牧乳业至少1.8万罐婴幼儿奶粉使用过期营养强化剂",
+  "brands": [
+   "西牧乳业",
+   "西悦",
+   "因爱宝贝"
+  ],
+  "category": "乳制品",
+  "region": "新疆",
+  "summary": "国家食药监总局2017年11月28日通报新疆西牧乳业食品安全生产规范体系检查情况：西悦婴儿配方奶粉（20170420）添加过期ARA，西悦幼儿配方奶粉两个批次共18150听的DHA于2017年4月11日过期仍在使用，因爱宝贝较大婴儿配方奶粉添加过期维生素复合包；另存在配方管理混乱、产品放行审核日期补签等问题。",
+  "harm": "至少18150听婴幼儿奶粉使用过期DHA等营养强化剂",
+  "outcome": "新疆食药监局要求西牧乳业停产整改、验收通过方可恢复生产；涉事批次已流向市场，企业称未全面召回，仅从经销商处撤回部分商品",
+  "sources": [
+   {
+    "title": "澎湃新闻：至少1.8万罐婴幼儿奶粉使用过期原料！西牧乳业被通报",
+    "url": "https://www.thepaper.cn/newsDetail_forward_1883849"
+   },
+   {
+    "title": "每日经济新闻：婴幼儿奶粉使用过期原料 西部牧业子公司被国家食药监总局通报",
+    "url": "https://www.nbd.com.cn/articles/2017-11-29/1166262.html"
+   }
+  ]
+ },
+ {
+  "id": "2021-abbott-vanillin-formula",
+  "date": "2021-05-06",
+  "title": "雅培铂优恩美力1段奶粉检出香兰素 被罚909万元",
+  "brands": [
+   "雅培"
+  ],
+  "category": "乳制品",
+  "region": "上海（原产爱尔兰）",
+  "summary": "2020年12月国家市场监管总局抽检，宁波孩子王鄞州万达店销售的雅培铂优恩美力婴儿配方奶粉0-6月龄1段（批号18042NT，2020-06-03生产）检出香兰素171.6μg/kg，不符合GB 2760-2014“0-6月龄婴幼儿配方食品不得添加任何食品用香料”的要求；原因系爱尔兰工厂管道清洗不彻底残留污染。",
+  "harm": "香兰素171.6μg/kg，不符合婴儿配方奶粉标准",
+  "outcome": "上海市市场监管局2021年5月6日对雅培贸易（上海）有限公司没收违法所得343.74万元、罚款909.31万元；涉事批次产品已召回",
+  "sources": [
+   {
+    "title": "上海市市场监督管理局：2021年第5期不合格食品风险控制和核查处置情况",
+    "url": "http://scjgj.sh.gov.cn/922/20210623/2c9bf2f67a2e1ac8017a36b2b6a25761.html"
+   },
+   {
+    "title": "新华网：雅培奶粉被检出问题！罚没1253万元！全部回收！",
+    "url": "http://www.xinhuanet.com/2021-05/19/c_1127465912.htm"
+   }
+  ]
+ },
+ {
+  "id": "2022-maiquer-propylene-glycol",
+  "date": "2022-06-27",
+  "title": "麦趣尔纯牛奶检出丙二醇 被罚7315万元",
+  "brands": [
+   "麦趣尔"
+  ],
+  "category": "乳制品",
+  "region": "新疆昌吉（抽检地浙江庆元）",
+  "summary": "2022年6月27日，浙江庆元县市场监管局抽检报告显示麦趣尔2批次纯牛奶含丙二醇；市场监管总局组织对14家企业及麦趣尔共23批次纯牛奶抽检，仅麦趣尔6批次检出丙二醇0.264—0.363g/kg。查明系企业在纯牛奶生产过程中超范围使用食用香精所致。",
+  "harm": "6批次纯牛奶检出丙二醇0.264—0.363g/kg，货值约522.51万元",
+  "outcome": "昌吉市市场监管局没收违法所得36.02万元、罚款7315.1万元；法定代表人和3名责任人另被罚款",
+  "sources": [
+   {
+    "title": "市场监管总局：市场监管总局要求新疆市场监管局严查麦趣尔纯牛奶检出丙二醇问题",
+    "url": "https://www.samr.gov.cn/xw/zj/art/2023/art_a51f3e1db43d4c29b12988d3669fa1c0.html"
+   },
+   {
+    "title": "央广网：麦趣尔纯牛奶因超范围使用食品添加剂 被罚款7315.1万元",
+    "url": "https://food.cnr.cn/whspgcs/ysyd/20220823/t20220823_525982012.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2024-longwang-infant-formula-cronobacter",
+  "date": "2024-06-23",
+  "title": "市场监管总局通告：龙贝乐婴儿配方奶粉检出克罗诺杆菌属",
+  "brands": [
+   "龙王",
+   "龙贝乐"
+  ],
+  "category": "乳制品",
+  "region": "黑龙江哈尔滨（生产地黑龙江农垦）",
+  "summary": "市场监管总局2024年第18号通告（2024年6月23日）：哈尔滨市道外区超级宝贝母婴童生活馆销售的、标称黑龙江省农垦龙王食品有限责任公司生产的龙贝乐婴儿配方奶粉（0—6月龄，1段）检出克罗诺杆菌属，不符合食品安全国家标准。",
+  "harm": "婴儿配方奶粉（1段）检出克罗诺杆菌属",
+  "outcome": "属地市场监管局已督促企业下架、召回不合格食品，并对生产企业、企业法定代表人及食品安全总监等相关责任人予以行政处罚",
+  "sources": [
+   {
+    "title": "市场监管总局：关于13批次食品抽检不合格情况的通告（2024年 第18号）",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2024/art_1a7471532ee84f259805165ea8368a47.html"
+   }
+  ]
+ },
+ {
+  "id": "2025-xuefeng-yak-milk-powder",
+  "date": "2025-02-21",
+  "title": "市场监管总局通告：青海雪峰牦牛乳业中老年高钙牦牛奶粉大肠菌群不合格",
+  "brands": [
+   "雪峰牦牛"
+  ],
+  "category": "乳制品",
+  "region": "青海西宁",
+  "summary": "市场监管总局2025年第2号通告（2025年2月21日）：青海省西宁王府井百货有限责任公司第一分公司销售的、标称青海雪峰牦牛乳业有限责任公司生产的中老年营养高钙牦牛奶粉，大肠菌群数不符合食品安全国家标准规定。",
+  "harm": "大肠菌群数不符合食品安全国家标准",
+  "outcome": "有关省级市场监管部门已组织开展核查处置",
+  "sources": [
+   {
+    "title": "市场监管总局：关于23批次食品抽检不合格情况的通告（2025年 第2号）",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2025/art_e5b5cc6e5a74480caeef03c4e87d8ea4.html"
+   }
+  ]
+ },
+ {
+  "id": "2025-langege-yogurt-acidity",
+  "date": "2025-11-29",
+  "title": "市场监管总局通报：内蒙古兰格格草原酸奶酸度不合格",
+  "brands": [
+   "兰格格"
+  ],
+  "category": "乳制品",
+  "region": "内蒙古呼和浩特土默特左旗",
+  "summary": "市场监管总局2025年11月29日通报（市监食检发〔2025〕111号，45批次）：呼和浩特市土默特左旗亿尚客北区便利超市店销售的、标称内蒙古兰格格乳业有限公司生产的草原酸奶（发酵乳），酸度检验值不符合食品安全国家标准规定。",
+  "harm": "酸度检验值不符合食品安全国家标准",
+  "outcome": "有关省级市场监管部门已组织开展核查处置",
+  "sources": [
+   {
+    "title": "市场监管总局办公厅：关于45批次食品抽检不合格情况的通报",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2025/art_181963ff0f504834a76040606c981983.html"
+   }
+  ]
+ },
+ {
+  "id": "2013-liu-liguo-gutter-oil",
+  "date": "2013-05-31",
+  "title": "全国特大“地沟油”案二审维持：主犯柳立国被判无期徒刑",
+  "brands": [
+   "格林生物能源",
+   "惠康油脂"
+  ],
+  "category": "食用油",
+  "region": "山东济南、河南（销往多地）",
+  "summary": "公安部督办、宁波公安侦办的特大跨省地沟油案：柳立国自2007年12月起利用餐厨废弃油加工提炼劣质油脂，明知购买方冒充食用油销售仍供货，至案发销售额近1亿元，其中流入食用市场926万余元。2013年4月16日宁波中院一审判柳立国无期徒刑，5月31日浙江高院二审维持原判。",
+  "harm": "销售额近1亿元，其中流入食用市场926万余元",
+  "outcome": "柳立国犯生产、销售有毒、有害食品罪和生产、销售伪劣产品罪被判无期徒刑、没收个人全部财产；鲁军、李树军等6人被判14年至7年不等",
+  "sources": [
+   {
+    "title": "每日经济新闻：全国最大宗地沟油案主犯终审判无期 7被告当庭翻供称不知卖作食用",
+    "url": "https://www.nbd.com.cn/articles/2013-05-31/746237.html"
+   },
+   {
+    "title": "现代金报（中国经济网）：宁波特大制售地沟油案一审宣判 主犯被判无期",
+    "url": "http://district.ce.cn/newarea/roll/201304/17/t20130417_734795.shtml"
+   }
+  ]
+ },
+ {
+  "id": "2024-panzhou-recycled-oil-hotpot",
+  "date": "2024-03-26",
+  "title": "贵州盘州一餐饮公司回收“口水油”做火锅底料销售117万元",
+  "brands": [],
+  "category": "食用油",
+  "region": "贵州六盘水盘州",
+  "summary": "贵州省市场监管局2024年3月26日发布10起民生领域“铁拳”行动典型案例：盘州某餐饮公司自2023年6月26日起指使后厨回收消费者吃剩的锅底，过滤残渣后收集上层油脂（口水油）作火锅底油制作锅底销售，销售总金额117.41万元；2023年9月27日现场查获底油118.65kg、废油147.45kg、底料40kg。",
+  "harm": "销售金额117.41万元",
+  "outcome": "2023年12月1日盘州市公安局移送盘州市人民检察院提起公诉",
+  "sources": [
+   {
+    "title": "澎湃新闻：贵州发布典型案例，一公司回收口水油制作火锅锅底卖出百万元被公诉",
+    "url": "https://www.thepaper.cn/newsDetail_forward_26815349"
+   }
+  ]
+ },
+ {
+  "id": "2024-xichang-gutter-oil-hotpot",
+  "date": "2024-09-26",
+  "title": "四川西昌一火锅店回收餐厨垃圾炼“地沟油” 10人获刑并判赔1451万元",
+  "brands": [],
+  "category": "食用油",
+  "region": "四川凉山西昌",
+  "summary": "西昌某老火锅店余某、廖某等人2019年1月至案发回收餐厨垃圾，过滤、蒸煮、水洗、回炼成“地沟油”制作火锅底料销售，锅底销售金额483.8万余元；2022年10月16日收网抓获犯罪嫌疑人10人，查获成品底料600余盒1500余斤、半成品3500余斤。",
+  "harm": "锅底销售金额483.8万余元",
+  "outcome": "2024年9月24日凉山州中院终审：余某等10人犯生产、销售有毒、有害食品罪，判处13年至1年6个月不等，罚金250万至5万元；5名股东按持股比例支付惩罚性赔偿金1451.4495万元",
+  "sources": [
+   {
+    "title": "澎湃新闻：火锅店熬制使用“地沟油”10人获刑，股东判赔1451万",
+    "url": "https://www.thepaper.cn/newsDetail_forward_28865062"
+   }
+  ]
+ },
+ {
+  "id": "2024-chengdu-tongyuanju-recycled-oil",
+  "date": "2024-11-05",
+  "title": "成都铜元局火锅店回收底油再上桌 相关人员获刑并被拟终身禁业",
+  "brands": [
+   "铜元局"
+  ],
+  "category": "食用油",
+  "region": "四川成都高新区",
+  "summary": "2024年3月11日成都高新区市场监管局接到举报，3月13日联合公安检查高新区铜元局火锅店，后厨人员当场承认将顾客食用后的火锅锅底油水分离、提取红油熬煮后制作新锅底；2024年9月3日法院判决店长及店员等犯生产、销售有毒、有害食品罪。",
+  "harm": "使用回收油制作火锅锅底供顾客食用",
+  "outcome": "相关人员被判处有期徒刑、罚金并禁止五年内从事食品相关职业；高新区市场监管局拟吊销食品经营许可证、终身禁止相关人员从事食品生产经营管理工作并列入严重违法失信名单",
+  "sources": [
+   {
+    "title": "新京报：回收底油给顾客食用，成都铜元局火锅一门店相关人员被判刑",
+    "url": "https://m.bjnews.com.cn/detail/1730775228168358.html"
+   }
+  ]
+ },
+ {
+  "id": "2024-enping-peanut-oil-aflatoxin",
+  "date": "2024-02-29",
+  "title": "广东恩平一食品公司压榨花生油黄曲霉毒素B1超标近8倍被罚",
+  "brands": [
+   "上谷食品"
+  ],
+  "category": "食用油",
+  "region": "广东江门恩平",
+  "summary": "恩平市市场监管局2023年10月16日对恩平市上谷食品有限公司生产的压榨花生油（2023-10-15）抽样检验，黄曲霉毒素B1实测178μg/kg（标准≤20μg/kg），检验结论不合格；该批6瓶1.5升装花生油货值270元。",
+  "harm": "黄曲霉毒素B1实测178μg/kg，超标7.9倍",
+  "outcome": "没收违法所得270元，罚款10000元；未建立出厂检验记录制度另予警告",
+  "sources": [
+   {
+    "title": "恩平市市场监督管理局：行政处罚决定书（恩平市上谷食品有限公司）",
+    "url": "http://www.enping.gov.cn/jmepsscjdj/gkmlpt/content/3/3046/post_3046749.html"
+   }
+  ]
+ },
+ {
+  "id": "2024-samr-peanut-aflatoxin",
+  "date": "2024-12-01",
+  "title": "市场监管总局通告：油炸花生米、花生芝麻酱黄曲霉毒素B1不合格",
+  "brands": [],
+  "category": "食用油",
+  "region": "安徽合肥、山东济南",
+  "summary": "市场监管总局2024年第29号通告（2024年12月1日，30批次）指出：安徽省合肥市包河区茅庐餐饮酒店加工销售的油炸花生米（自制）、山东省济南市高新开发区火凤鲜行餐厅销售的标称济南槐荫加点香油加工厂生产的花生芝麻酱，黄曲霉毒素B1检验值均不符合食品安全国家标准规定。",
+  "harm": "花生制品黄曲霉毒素B1超标",
+  "outcome": "有关省级市场监管部门已组织开展核查处置",
+  "sources": [
+   {
+    "title": "市场监管总局：关于30批次食品抽检不合格情况的通告（2024年 第29号）",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2024/art_c8ee5103033e4c5094946615cf3bcf90.html"
+   }
+  ]
+ },
+ {
+  "id": "2025-samr-camellia-oil-bap",
+  "date": "2025-05-24",
+  "title": "市场监管总局通告：安徽尚野山茶油苯并[a]芘、过氧化值不合格",
+  "brands": [
+   "尚野茶油"
+  ],
+  "category": "食用油",
+  "region": "安徽巢湖（淘宝销售）",
+  "summary": "市场监管总局2025年第9号通告（2025年5月24日，38批次）指出：淘宝网都邑粮油食品店（经营者安徽省巢湖市都邑百货商行）销售的、标称安徽尚野茶油有限公司生产的尚野山茶油，苯并[a]芘检验值不符合食品安全国家标准，过氧化值既不符合食品安全国家标准也不符合相关产品执行标准要求。",
+  "harm": "苯并[a]芘与过氧化值均不合格",
+  "outcome": "有关省级市场监管部门已组织开展核查处置",
+  "sources": [
+   {
+    "title": "市场监管总局：关于38批次食品抽检不合格情况的通告（2025年 第9号）",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2025/art_67e00f420f8f417fb8e2fe16663ecc70.html"
+   }
+  ]
+ },
+ {
+  "id": "2025-samr-sunflower-oil-bap",
+  "date": "2025-07-19",
+  "title": "市场监管总局通告：新疆庄子实业葵花籽油苯并[a]芘不合格",
+  "brands": [
+   "庄子实业"
+  ],
+  "category": "食用油",
+  "region": "新疆昌吉呼图壁",
+  "summary": "市场监管总局2025年第10号通告（2025年7月19日，35批次）：新疆昌吉回族自治州呼图壁县孔淑芹食品店销售的、标称新疆庄子实业有限公司生产的葵花籽油，苯并[a]芘检验值不符合食品安全国家标准规定；同批还通报一款台湾产胡麻油酸价不合格。",
+  "harm": "葵花籽油苯并[a]芘不合格",
+  "outcome": "有关省级市场监管部门已组织开展核查处置",
+  "sources": [
+   {
+    "title": "市场监管总局：关于35批次食品抽检不合格情况的通告（2025年 第10号）",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2025/art_4375a079d848481b8e16eeb1973a3bb3.html"
+   }
+  ]
+ },
+ {
+  "id": "2020-danzhou-peanut-oil-aflatoxin",
+  "date": "2020-05-06",
+  "title": "海南儋州3家榨油商家花生油黄曲霉毒素B1超标被罚 最高7.5万元",
+  "brands": [
+   "兰洋永标副食店",
+   "南丰香天湖榨油坊",
+   "那大鸿润花生油加工厂"
+  ],
+  "category": "食用油",
+  "region": "海南儋州",
+  "summary": "儋州市市场监管局2019年12月至2020年1月对花生油抽样送检，3家商家黄曲霉毒素B1项目不合格；其中儋州兰洋永标副食店销售自制无标签瓶装花生油350斤，被罚7.5万元；儋州南丰香天湖榨油坊被警告并罚5000元；儋州那大鸿润花生油加工厂被警告并罚8000元。",
+  "harm": "花生油黄曲霉毒素B1超标",
+  "outcome": "责令改正，没收违法所得并处罚款，罚没合计最高79725元",
+  "sources": [
+   {
+    "title": "南海网（导油网）：花生油抽检黄曲霉毒素超标，海南儋州3家榨油商家分别获处罚",
+    "url": "https://www.oilcn.com/article/2015/10/3_72221.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-qiongzhong-peanut-oil-aflatoxin",
+  "date": "2026-10-23",
+  "title": "海南琼中一榨油坊花生油黄曲霉毒素B1超标被罚5000元",
+  "brands": [
+   "阳江某榨油坊"
+  ],
+  "category": "食用油",
+  "region": "海南琼中",
+  "summary": "琼中县市场监管局2026年第2期典型案例：2026年1月28日对琼中阳江某榨油坊当日生产的花生油抽检，黄曲霉毒素B1不合格；该坊用400斤花生生产花生油180斤并全部售出，货值2340元、违法所得500元。",
+  "harm": "花生油黄曲霉毒素B1不合格",
+  "outcome": "2026年5月21日被责令改正，罚款5000元并没收违法所得500元",
+  "sources": [
+   {
+    "title": "琼中县市场监管局（海南食品安全网）：琼中县市场监管局公布一批重点品种食品安全突出问题典型案例（2026年第2期）",
+    "url": "https://www.hifsn.cn/cms/index/shows/catid/14/id/25302.html"
+   }
+  ]
+ },
+ {
+  "id": "2024-mianzhu-gutter-oil-hotpot",
+  "date": "2024-07-21",
+  "title": "四川绵竹4起火锅店使用“地沟油”案宣判 7人获刑",
+  "brands": [],
+  "category": "食用油",
+  "region": "四川德阳绵竹",
+  "summary": "绵竹市人民法院2024年7月公布集中审理的4起涉生产、销售有毒、有害食品罪刑事附带民事公益诉讼案：4家火锅店经营者在2022年至2023年间回收顾客食用后的火锅剩油熬制“老油”加入锅底销售，马某等7名被告人被判刑。",
+  "harm": "4起案件涉案火锅锅底销售金额合计2.23万元",
+  "outcome": "7人分别被判处7个月至1年有期徒刑（缓刑）并处罚金、适用禁止令，承担销售金额十倍的惩罚性赔偿并在县级以上媒体公开赔礼道歉",
+  "sources": [
+   {
+    "title": "澎湃新闻：火锅店熬制使用“地沟油”！7人被判刑",
+    "url": "https://www.thepaper.cn/newsDetail_forward_28150816"
+   }
+  ]
+ },
+ {
+  "id": "2019-yiyang-cadmium-rice-1440t",
+  "date": "2019-07-03",
+  "title": "湖南益阳1440吨镉超标大米流入口粮市场 16人获刑",
+  "brands": [
+   "华港科技饲料",
+   "稻香源米业"
+  ],
+  "category": "粮油",
+  "region": "湖南益阳（流向贵州、广西、云南昭通等）",
+  "summary": "财新2019年7月3日报道湖南省高院二审判决：湖南益阳华港科技饲料有限公司总经理王鹏等人将本应作饲料用途的镉严重超标稻谷销售给米厂，2017年5月至7月共有1440.25吨镉大米流入口粮市场，流向益阳桃江、湘潭湘乡及贵州、广西、云南昭通等地。",
+  "harm": "1440.25吨镉超标大米流入口粮市场",
+  "outcome": "16人被判刑",
+  "sources": [
+   {
+    "title": "财新网：1440吨镉米两年前流入口粮市场 湖南益阳16人获刑",
+    "url": "http://science.caixin.com/2019-07-03/101435014.html"
+   }
+  ]
+ },
+ {
+  "id": "2020-zhenxiong-cadmium-rice",
+  "date": "2020-04-21",
+  "title": "云南镇雄销毁99.425吨来自湖南益阳的镉超标大米",
+  "brands": [],
+  "category": "粮油",
+  "region": "云南昭通镇雄（来源湖南益阳赫山）",
+  "summary": "2020年4月，云南镇雄县在检查不合格米线后溯源，查获重金属超标大米99.425吨并碾压后送电厂锅炉销毁；涉及15起案件，其中重金属超标（主要是镉）13起，没收大米77.35吨，涉及7家生产企业均属湖南益阳市赫山区。益阳市随后对7家涉事企业立案调查。",
+  "harm": "销毁镉超标大米99.425吨",
+  "outcome": "7家涉事企业被立案调查",
+  "sources": [
+   {
+    "title": "新京报：益阳镉大米详情待披露，当地企业曾多次涉大米镉超标案",
+    "url": "https://www.bjnews.com.cn/detail/158791104314160.html"
+   }
+  ]
+ },
+ {
+  "id": "2022-yangchun-cadmium-rice",
+  "date": "2022-06-16",
+  "title": "广东阳春夫妻制售镉超标“毒大米” 被判15年并赔8700余万元",
+  "brands": [
+   "阳春市某粮食加工厂"
+  ],
+  "category": "粮油",
+  "region": "广东阳江阳春",
+  "summary": "阳江中院审结一起生产、销售“毒大米”案：朱某顺、严某芳夫妇2019年1月至8月从粮库购买限定作“饲料”、严禁流入口粮市场的镉超标稻谷5884.5吨，勾兑加工后包装销售到阳春及周边米店，销售金额不低于872.33万元。",
+  "harm": "购入镉超标稻谷5884.5吨，销售金额不低于872.33万元",
+  "outcome": "朱某顺、严某芳分别被判有期徒刑15年、10年，罚金500万元、350万元，连带支付十倍惩罚性赔偿金8723.335万元并在省级报纸公开赔礼道歉",
+  "sources": [
+   {
+    "title": "人民法院报（人民周刊网）：广东阳春一对夫妻制售“毒大米”被判刑",
+    "url": "https://www.peopleweekly.cn/html/2022/fazhi_0616/130219.html"
+   }
+  ]
+ },
+ {
+  "id": "2023-lianhua-cadmium-rice-official",
+  "date": "2023-01-20",
+  "title": "江西莲花县原粮食局长将897吨镉超标稻谷当口粮销售获刑三年",
+  "brands": [],
+  "category": "粮油",
+  "region": "江西萍乡莲花",
+  "summary": "财新2023年1月20日披露判决书：江西萍乡莲花县原粮食局局长陈高平滥用职权，将897吨镉含量在0.4mg/kg以上的工业用稻谷以口粮销售；将2215吨镉含量0.2—0.4mg/kg稻谷以“转圈粮”方式转运到省级储备库；将300多吨镉超标稻谷以“空气粮”方式冒充中储粮新收“托市粮”骗取补贴。",
+  "harm": "897吨镉超标稻谷非法流入口粮市场",
+  "outcome": "陈高平被判有期徒刑三年",
+  "sources": [
+   {
+    "title": "财新网：非法处置镉稻并骗补 江西一粮食局长获刑三年",
+    "url": "https://china.caixin.com/2023-01-20/101991193.html"
+   }
+  ]
+ },
+ {
+  "id": "2023-315-fragrant-rice",
+  "date": "2023-03-15",
+  "title": "央视3·15曝光安徽“香精大米”冒充泰国香米",
+  "brands": [
+   "香王粮油",
+   "楚丰工贸",
+   "永良米业"
+  ],
+  "category": "粮油",
+  "region": "安徽合肥肥东、淮南寿县",
+  "summary": "2023年央视3·15晚会曝光合肥市香王粮油食品科技有限公司、淮南市楚丰工贸有限公司、淮南市寿县永良米业用本地产大米添加无标识香精冒充泰国香米，一年销量上千吨；上海朗枫香料有限公司违规生产大米香精。",
+  "harm": "楚丰工贸生产香精大米90200公斤，货值34.74万元",
+  "outcome": "楚丰工贸被罚555万余元、没收违法所得并吊销食品生产许可证；永良米业因虚假宣传被罚200万元；香王粮油被查封、法人被传唤",
+  "sources": [
+   {
+    "title": "中新网：安徽省市场监督管理局：已查处三家涉假香米问题企业",
+    "url": "http://www.chinanews.com.cn/cj/2023/03-15/9972434.shtml"
+   },
+   {
+    "title": "澎湃新闻：超范围使用添加剂，央视315晚会曝光的香米公司被罚555万",
+    "url": "https://www.thepaper.cn/newsDetail_forward_23618862"
+   }
+  ]
+ },
+ {
+  "id": "2023-hunan-grain-group-cadmium-rice",
+  "date": "2023-03-15",
+  "title": "湖南粮食集团将13010吨镉超标稻谷检测造假后以口粮价格销售",
+  "brands": [
+   "湖南粮食集团"
+  ],
+  "category": "粮油",
+  "region": "湖南",
+  "summary": "财新2023年3月15日报道“赵友维事件”后续判决：湖南粮食集团将废标后的13010吨镉含量超过0.4毫克/千克、严禁流入口粮市场的稻谷，通过检测造假方式再次以口粮价格销售；赵友维在废标后又购买其中一部分加工成大米销售。",
+  "harm": "13010吨镉超标稻谷经检测造假流入口粮市场",
+  "outcome": "判决书披露涉案人员被依法追责",
+  "sources": [
+   {
+    "title": "财新网：湖南镉稻“赵友维事件”后续 省粮食集团造假卖超标粮",
+    "url": "https://china.caixin.com/2023-03-15/102002573.html"
+   }
+  ]
+ },
+ {
+  "id": "2017-jinghai-duoliu-fake-seasoning",
+  "date": "2017-01-16",
+  "title": "天津静海独流镇调料造假窝点聚集 假冒品牌调料流向全国",
+  "brands": [
+   "王守义",
+   "李锦记",
+   "海天",
+   "太太乐",
+   "雀巢",
+   "家乐"
+  ],
+  "category": "调味品",
+  "region": "天津静海独流镇",
+  "summary": "2017年1月16日新京报曝光天津静海区独流镇聚集四五十家调料造假窝点：用工业盐、色素、食品添加剂和自来水勾兑假酱油、醋；回收瓜子加工企业用过的八角、花椒、小茴香粉碎灌装假冒“王守义十三香”，假冒雀巢、太太乐、家乐、海天、李锦记等品牌，流向北京、上海、安徽等十余省市。",
+  "harm": "查处7个窝点，查扣各类假冒品牌调料近10吨",
+  "outcome": "抓获涉案人员18名，主犯全部落网；15名责任人被问责，其中12人受党纪政纪处分，两名副区长被处分或诫勉",
+  "sources": [
+   {
+    "title": "新华网：天津问责“调料造假事件”：12名官员被处分",
+    "url": "http://www.xinhuanet.com/politics/2017-02/17/c_1120484974.htm"
+   },
+   {
+    "title": "新华网（新京报）：工业盐勾兑色素造酱油 废料回收做出“十三香”",
+    "url": "http://www.xinhuanet.com/politics/2017-01/16/c_1120316536.htm"
+   }
+  ]
+ },
+ {
+  "id": "2022-qixian-vinegar-acetic-acid",
+  "date": "2023-03-16",
+  "title": "山西祁县一醋业公司用冰乙酸勾兑食醋约320吨 移送公安",
+  "brands": [
+   "乔家精酿食品"
+  ],
+  "category": "调味品",
+  "region": "山西晋中祁县",
+  "summary": "晋中市市场监管局2022年典型案例：2022年5月18日祁县市场监管局接公安通报，查获运往山西乔家精酿食品有限公司的0.8吨无标识冰乙酸，并在该公司查获15个品种成品食醋1491箱、半成品117.5kg及异地仓库无标识冰乙酸10吨；经查该公司自2022年1月起用自来水、食醋、食盐及冰乙酸勾兑生产食醋约320吨。",
+  "harm": "使用冰乙酸10吨勾兑生产食醋约320吨",
+  "outcome": "2022年6月16日移送祁县公安局，次日公安机关依法立案侦查",
+  "sources": [
+   {
+    "title": "晋中市市场监督管理局（中国质量新闻网）：【山西】晋中市市场监督管理局2022年典型案例",
+    "url": "https://www.cqn.com.cn/ms/content/2023-03/16/content_8919226.htm"
+   }
+  ]
+ },
+ {
+  "id": "2023-qingxu-vinegar-acetic-acid",
+  "date": "2023-04",
+  "title": "山西清徐一醋厂用冰乙酸勾兑食醋销往全国 14人获刑",
+  "brands": [
+   "清徐县某醋业公司"
+  ],
+  "category": "调味品",
+  "region": "山西太原清徐",
+  "summary": "太原市检察院2023年7月通报：2020年1月至2021年11月，清徐县某醋业有限公司实际控制人武某明知冰乙酸不可用于食醋，仍购买冰乙酸勾兑食醋销往全国各地，销售金额67.5862万元。",
+  "harm": "销售金额67.5862万元",
+  "outcome": "2023年4月清徐县法院以生产、销售伪劣产品罪判处公司罚金40万元、赔偿101.3793万元；武某等14人被判1年至4年不等有期徒刑并处罚金",
+  "sources": [
+   {
+    "title": "中新网：山西一醋厂使用冰乙酸被罚 专家：食品添加剂冰乙酸不可用于食醋",
+    "url": "https://www.chinanews.com.cn/sh/2023/08-09/10058206.shtml"
+   }
+  ]
+ }
+]
