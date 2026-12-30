@@ -43,6 +43,7 @@ header h1 b{color:#ff4d3d}header h1 img{width:44px;height:44px;border-radius:10p
 header p{margin:8px 0 0;color:#c9c2b8;max-width:680px}
 .stats{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px}
 .stats div{font-size:13px;color:#c9c2b8}.stats strong{display:block;font-size:24px;color:#fff;font-variant-numeric:tabular-nums}
+.stats-note{flex-basis:100%;font-size:12px;color:#c9c2b8;margin-top:-8px}
 nav.tabs{display:flex;gap:2px;margin:18px 0 0;border-bottom:1px solid var(--line);overflow-x:auto;position:sticky;top:0;background:var(--bg);z-index:5}
 nav.tabs button{background:none;border:0;padding:11px 14px;font:inherit;color:var(--mut);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
 nav.tabs button.on{color:var(--ink);border-color:var(--red);font-weight:600}
@@ -94,16 +95,20 @@ nav.tabs button.on{color:var(--ink);border-color:var(--red);font-weight:600}
 .prerender .pre-news{list-style:none;padding:0;margin:0}
 .prerender .pre-news li{padding:6px 0;border-bottom:1px solid var(--line)}
 .prerender .pre-note{font-size:12.5px;color:var(--mut);margin-top:18px}
-.prerender.out{opacity:0;transition:opacity .2s}
+.js #prerender{display:none}
+body:not(.ready) #v-hist{min-height:100vh}
 @media(max-width:480px){.grid{grid-template-columns:1fr}}
+.l4-ad-wrap,.l4-ad{min-height:86px;contain:layout style}
+@media(max-width:420px){.l4-ad-wrap,.l4-ad{min-height:76px}}
 footer{color:var(--mut);font-size:12.5px;padding:30px 0 40px;border-top:1px solid var(--line);margin-top:30px}
 </style>
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <header><div class="wrap">
-<h1><img src="logo.svg" alt="">食安<b>404</b></h1>
+<h1><img src="logo.svg" alt="" width="44" height="44">食安<b>404</b></h1>
 <p>中国大陆食品与药品安全事件清单：从 2008 年三鹿三聚氰胺奶粉开始，一条一条记下来，另设校园食品安全、疫苗安全与药品安全三档。每条附公开来源，新闻每日自动更新。</p>
-<div class="stats" id="stats"></div>
+<div class="stats" id="stats"><div title="四档原始合计 419 条，7 起跨档重复事件只计一次"><strong>412</strong>全部事件（去重）</div><div><strong>147</strong>食品事件</div><div><strong>108</strong>校园事件</div><div><strong>51</strong>疫苗事件</div><div><strong>113</strong>药品事件</div><div><strong>402</strong>条新闻</div><div class="stats-note">注：四档原始条目共 419 条，7 起跨档重复事件（毒胶囊、榆林学生奶、上海中芯、成都七中、鼠头鸭脖、天水铅中毒、绿捷虾仁）在「全部」统计中只计一次。</div></div>
 </div></header>
 <main class="wrap">
 <nav class="tabs">
@@ -192,7 +197,7 @@ footer{color:var(--mut);font-size:12.5px;padding:30px 0 40px;border-top:1px soli
 <p class="pre-note">本页为静态预渲染目录，供搜索引擎与未启用 JavaScript 的客户端读取；启用 JavaScript 后将显示完整的搜索、筛选、统计图表与互动界面。</p>
 </div>
 <section id="v-list">
-<div class="sub" id="sub" hidden><span class="chip on" data-s="hist">历史事件</span><span class="chip" data-s="news">最新新闻</span></div>
+<div class="sub" id="sub"><span class="chip on" data-s="hist">历史事件</span><span class="chip" data-s="news">最新新闻</span></div>
 <div id="v-hist">
 <div class="bar">
 <input id="q" placeholder="搜索 事件 / 品牌 / 地区">
@@ -225,8 +230,10 @@ const prov=r=>{r=r||'';if(/全国|多地|多省/.test(r))return '全国/多地';
 const COL=['#c8231e','#e8742b','#f2b33d','#6a9e3f','#2f8f8a','#3d6fb6','#7a4fa8','#b5487c','#8c6d4f','#5d554b','#a3a09b','#d98c8c','#9bbfd9','#c4b17a'];
 const SETS={food:{file:'incidents.json',news:'news.json',name:'食品'},campus:{file:'campus.json',news:'campus-news.json',name:'校园'},vaccine:{file:'vaccine.json',news:'vaccine-news.json',name:'疫苗'},drug:{file:'drug.json',news:'drug-news.json',name:'药品'}};
 const DATA={},NEWS={};let view='food',sub='hist',ntag='',nshow=60,cset='all';
-const load=f=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+const VER='202612300808';
+const load=f=>fetch(f+'?v='+VER,{cache:'force-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
 const SHARE_BASE='https://food404.eu.cc/';let IDSETS={},ANCHOR={};
+const DUPNOTE='毒胶囊、榆林学生奶、上海中芯、成都七中、鼠头鸭脖、天水铅中毒、绿捷虾仁';
 function anchorOf(k,e){const a=IDSETS[e.id]||[];if(a.length<2)return 'ev-'+e.id;const p=a.find(x=>x[1].dedup_primary);const ck=p?p[0]:a[0][0];return ck===k?'ev-'+e.id:'ev-'+e.id+'--'+k}
 function buildIndex(){IDSETS={};ANCHOR={};['food','campus','vaccine','drug'].forEach(k=>(DATA[k]||[]).forEach(e=>{(IDSETS[e.id]=IDSETS[e.id]||[]).push([k,e])}));['food','campus','vaccine','drug'].forEach(k=>(DATA[k]||[]).forEach(e=>{ANCHOR[anchorOf(k,e)]={set:k,e}}))}
 function card(e,k){const a=k?anchorOf(k,e):'';return `<div class="item"${a?` id="${a}"`:''}><h3>${esc(e.title)}</h3>
@@ -235,11 +242,11 @@ function card(e,k){const a=k?anchorOf(k,e):'';return `<div class="item"${a?` id=
 ${e.harm?`<div class="kv"><span>后果：</span>${esc(e.harm)}</div>`:''}
 ${e.outcome?`<div class="kv"><span>处理：</span>${esc(e.outcome)}</div>`:''}
 <div class="src">${(e.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.title||'来源')}</a>`).join('')}</div></div>`}
-function fillFilters(){const D=DATA[view]||[];
+function fillFilters(clearQ=true){const D=DATA[view]||[];
  const set=(sel,vals,lab)=>{const el=$(sel);el.innerHTML=`<option value="">${lab}</option>`;vals.forEach(v=>el.add(new Option(v,v)))};
  set('#cat',[...new Set(D.map(e=>e.category))].sort(),'全部类别');
  set('#prov',[...new Set(D.map(e=>prov(e.region)))].sort((a,b)=>PROVS.indexOf(a)-PROVS.indexOf(b)),'全部省份');
- set('#yr',[...new Set(D.map(e=>e.date.slice(0,4)))].sort().reverse(),'全部年份');$('#q').value=''}
+ set('#yr',[...new Set(D.map(e=>e.date.slice(0,4)))].sort().reverse(),'全部年份');if(clearQ)$('#q').value=''}
 function rlist(){const D=DATA[view]||[];const q=$('#q').value.trim(),c=$('#cat').value,p=$('#prov').value,y=$('#yr').value;
  const L=D.filter(e=>(!c||e.category===c)&&(!p||prov(e.region)===p)&&(!y||e.date.startsWith(y))&&(!q||JSON.stringify([e.title,e.summary,e.brands,e.region]).includes(q)));
  if(!D.length){$('#list').innerHTML='<div class="empty">资料整理中，稍后更新</div>';return}
@@ -296,7 +303,7 @@ function rcharts(){
   h+=`<div class="panel" style="grid-column:1/-1"><h4>相关新闻数量（自动抓取，2026 年 10 月起按月）</h4>${vbar(count(inWin,i=>(i.date||'').slice(0,7)),ms)}<p class="meta" style="margin:8px 0 0">新闻自动抓取自 2026 年 10 月底才开始收录，因此只显示 2026-10 起的月份（此前的空白月份不是没新闻，而是未收录）。</p></div>`}
  $('#charts').innerHTML=h}
 function render(){$('#v-list').hidden=!(view in SETS);$('#v-news').hidden=!(view==='news'||(view in SETS&&sub==='news'));$('#v-charts').hidden=view!=='charts';
- $('#sub').hidden=!(view in SETS);$('#v-hist').hidden=sub!=='hist'||!(view in SETS);
+ $('#sub').style.visibility=(view in SETS)?'':'hidden';$('#v-hist').hidden=sub!=='hist'||!(view in SETS);
  $('#sub').querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c.dataset.s===sub));
  if(view==='charts')return rcharts();if(view==='news'||sub==='news')return rnews();rlist()}
 document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav.tabs button').forEach(x=>x.classList.toggle('on',x===b));view=b.dataset.t;sub='hist';ntag='';nshow=60;if(location.hash.startsWith('#ev-')){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}if(view in SETS)fillFilters();render()});
@@ -307,10 +314,29 @@ function setView(v){view=v;sub='hist';ntag='';nshow=60;document.querySelectorAll
 function openHash(smooth){const m=decodeURIComponent(location.hash||'').match(/^#(ev-[A-Za-z0-9_-]+)$/);if(!m)return false;const t=ANCHOR[m[1]];if(!t)return false;document.querySelectorAll('.item.hl').forEach(x=>x.classList.remove('hl'));setView(t.set);const el=document.getElementById(m[1]);if(!el)return false;el.classList.add('hl');requestAnimationFrame(()=>el.scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'}));setTimeout(()=>el.classList.remove('hl'),5000);return true}
 window.addEventListener('hashchange',()=>{if(/^#ev-/.test(location.hash))openHash(true)});
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('.cp');if(!b)return;const a=b.dataset.a,url=SHARE_BASE+'#'+a;const done=()=>{b.textContent='已复制 ✓';b.classList.add('ok');setTimeout(()=>{b.textContent='复制链接';b.classList.remove('ok')},1600)};const fb=()=>{try{const ta=document.createElement('textarea');ta.value=url;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();done()}catch(e){}};if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(url).then(done,fb);else fb();try{history.replaceState(null,'','#'+a)}catch(e){}});
-Promise.all(Object.entries(SETS).flatMap(([k,v])=>[load(v.file).then(d=>DATA[k]=(d||[]).sort((a,b)=>b.date.localeCompare(a.date))),load(v.news).then(d=>NEWS[k]=d)])).then(()=>{
+let statsHtml='',hashDone=false;
+function updateStats(){
  const T=k=>(DATA[k]||[]).length,nn=['food','campus','vaccine','drug'].reduce((a,k)=>a+(NEWS[k]?.items?.length||0),0),raw=['food','campus','vaccine','drug'].reduce((a,k)=>a+T(k),0),ALL=dedupAll().length;
- $('#stats').innerHTML=`<div title="四档原始合计 ${raw} 条，${raw-ALL} 起跨档重复事件只计一次"><strong>${ALL}</strong>全部事件（去重）</div><div><strong>${T('food')}</strong>食品事件</div><div><strong>${T('campus')}</strong>校园事件</div><div><strong>${T('vaccine')}</strong>疫苗事件</div><div><strong>${T('drug')}</strong>药品事件</div><div><strong>${nn}</strong>条新闻</div><div style="flex-basis:100%;font-size:12px;color:#c9c2b8;margin-top:-8px">注：四档原始条目共 ${raw} 条，${raw-ALL} 起跨档重复事件（毒胶囊、榆林学生奶、上海中芯、成都七中、鼠头鸭脖、天水铅中毒、绿捷虾仁）在「全部」统计中只计一次。</div>`;
- buildIndex();fillFilters();render();const pr=document.getElementById('prerender');if(pr){pr.classList.add('out');setTimeout(()=>pr.remove(),250)}if(location.hash)setTimeout(()=>openHash(true),0)});
+ const html=`<div title="四档原始合计 ${raw} 条，${raw-ALL} 起跨档重复事件只计一次"><strong>${ALL}</strong>全部事件（去重）</div><div><strong>${T('food')}</strong>食品事件</div><div><strong>${T('campus')}</strong>校园事件</div><div><strong>${T('vaccine')}</strong>疫苗事件</div><div><strong>${T('drug')}</strong>药品事件</div><div><strong>${nn}</strong>条新闻</div><div class="stats-note">注：四档原始条目共 ${raw} 条，${raw-ALL} 起跨档重复事件（${DUPNOTE}）在「全部」统计中只计一次。</div>`;
+ if(html!==statsHtml){$('#stats').innerHTML=html;statsHtml=html}
+}
+function loadRest(){
+ const djobs=['campus','vaccine','drug'].map(k=>load(SETS[k].file).then(d=>{
+  DATA[k]=(d||[]).sort((a,b)=>b.date.localeCompare(a.date));buildIndex();
+  if(view===k){fillFilters(false);render()}else if(view==='charts')rcharts();
+ }));
+ const njobs=['food','campus','vaccine','drug'].map(k=>load(SETS[k].news).then(d=>{
+  NEWS[k]=d;if(view==='news'||(view in SETS&&sub==='news'))rnews();else if(view==='charts')rcharts();
+ }));
+ Promise.all(djobs).then(()=>{if(location.hash&&!hashDone)hashDone=openHash(true)});
+ Promise.all([Promise.all(djobs),Promise.all(njobs)]).then(updateStats);
+}
+load(SETS.food.file).then(d=>{
+ DATA.food=(d||[]).sort((a,b)=>b.date.localeCompare(a.date));
+ const pr=document.getElementById('prerender');if(pr)pr.remove();
+ buildIndex();fillFilters();render();document.body.classList.add('ready');
+ loadRest();
+});
 </script>
 <script src="https://404live.eu.cc/ad.js?v=20261225" data-src="https://404live.eu.cc/ads.json?v=20261225" defer></script>
 </body>
