@@ -304,6 +304,29 @@
   "page": "https://food404.eu.cc/e/2026-guilin-nanxiang-moxifloxacin.html"
  },
  {
+  "id": "2026-tancheng-fake-cooking-oil",
+  "set": "food",
+  "set_label": "食品事件",
+  "date": "2026-11-15",
+  "title": "山东郯城地下窝点勾兑伪劣食用油网售980万余元 受雇生产者姜某获刑7年",
+  "category": "食用油",
+  "region": "山东临沂郯城（电商渠道销往全国）",
+  "brands": [],
+  "summary": "临沂市中级人民法院、临沂市人民检察院2026年11月15日联合发布涉食品安全犯罪典型案例：王某某、陈某某（均另案处理）在山东省郯城县某村租赁厂房、安装设备建立地下窝点生产伪劣食用油；被告人姜某受二人雇佣，负责采购原料、油脂勾兑、调制、灌装并带领工人，以色拉油冒充橄榄油等高端油脂，用棉籽油搭配香精勾兑冒充花生油、香油，大批量生产并通过电商渠道对外销售，销售金额980万余元。2025年9月，郯城县人民检察院对姜某提起公诉。",
+  "harm": "伪劣食用油销售金额980万余元",
+  "outcome": "郯城县人民法院以生产、销售伪劣产品罪判处姜某有期徒刑七年，并处罚金人民币二十万元；主犯王某某、陈某某另案处理",
+  "sources": [
+   {
+    "title": "澎湃新闻（临沂市中级人民法院、临沂市人民检察院）：多人被判刑！临沂市法院、市检察院联合发布",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34487233"
+   }
+  ],
+  "source_count": 1,
+  "anchor": "ev-2026-tancheng-fake-cooking-oil",
+  "url": "https://food404.eu.cc/#ev-2026-tancheng-fake-cooking-oil",
+  "page": "https://food404.eu.cc/e/2026-tancheng-fake-cooking-oil.html"
+ },
+ {
   "id": "2026-27-batches-trt",
   "set": "drug",
   "set_label": "药品事件",
@@ -479,6 +502,34 @@
   "anchor": "ev-2026-qiongzhong-peanut-oil-aflatoxin",
   "url": "https://food404.eu.cc/#ev-2026-qiongzhong-peanut-oil-aflatoxin",
   "page": "https://food404.eu.cc/e/2026-qiongzhong-peanut-oil-aflatoxin.html"
+ },
+ {
+  "id": "2026-yikoufu-walnut-oil-soybean",
+  "set": "food",
+  "set_label": "食品事件",
+  "date": "2026-09-27",
+  "title": "央视曝光“一口福”核桃油实为大豆油 直播假借公益助农半年卖6.4万单310万元",
+  "category": "食用油",
+  "region": "江苏泰州兴化（直播间销往全国）",
+  "brands": [
+   "一口福",
+   "香满厨",
+   "豫丰一口福",
+   "香厨记"
+  ],
+  "summary": "2026年9月27日央视《每周质量报告》曝光：市场监管总局开展直播带货食品安全专项抽检，从“福满多粮油铺”直播间店铺购买的“一口福”牌核桃油棕榈酸含量异常（实测值10.8，超出GB/T 22327—2019《核桃油》规定的2.2%～10.0%区间）。该产品在名为“人民供销社广平供销社甄选”的直播间以“公益助农”名义销售，标称建议零售价298元，直播间仅售39元／5斤，宣称“配料只有核桃”“6个月大的小宝宝也能吃”，半年实际成交超6.4万单、销售金额超310万元。执法人员锁定销售人孙某及其位于江苏兴化的生产窝点，孙某承认用普通大豆油灌装冒充核桃油；该窝点未取得食品生产许可证，还同时灌装“香满厨”牌核桃油、“豫丰一口福”紫苏籽油、“香厨记”紫苏籽油等，产品厂名、厂址、生产许可证等标称信息全部虚假。现场查获造假用大豆油2660升、空塑料瓶5128个、标签贴纸1万余张、已灌装待售假冒油品288瓶及储油罐、灌装机等设备。每售出一单39元产品，中间商谷某抽成1.2至1.6元，主播抽成9.2至9.6元，孙某每单获利约1.2元。",
+  "harm": "半年成交超6.4万单，销售金额超310万元",
+  "outcome": "市场监管部门专项抽检发现并查处，现场查获大批大豆油及灌装设备；报道未披露最终处罚结果",
+  "sources": [
+   {
+    "title": "界面新闻（腾讯新闻）：央视曝光“一口福”39元核桃油实为大豆油，半年卖了310万",
+    "url": "https://news.qq.com/rain/a/20260928A091S600"
+   }
+  ],
+  "source_count": 1,
+  "anchor": "ev-2026-yikoufu-walnut-oil-soybean",
+  "url": "https://food404.eu.cc/#ev-2026-yikoufu-walnut-oil-soybean",
+  "page": "https://food404.eu.cc/e/2026-yikoufu-walnut-oil-soybean.html"
  },
  {
   "id": "2026-nuist-affiliated-kindergarten",
@@ -951,6 +1002,29 @@
   "anchor": "ev-2026-ghost-takeaway-seven-platforms",
   "url": "https://food404.eu.cc/#ev-2026-ghost-takeaway-seven-platforms",
   "page": "https://food404.eu.cc/e/2026-ghost-takeaway-seven-platforms.html"
+ },
+ {
+  "id": "2026-dancheng-fake-sesame-oil",
+  "set": "food",
+  "set_label": "食品事件",
+  "date": "2026-04-09",
+  "title": "河南郸城民房内用大豆油加香精色素勾兑“小磨香油” 网售239万余元 两被告获刑13年、12年",
+  "category": "食用油",
+  "region": "河南周口郸城",
+  "brands": [],
+  "summary": "郸城县人民法院2026年4月9日通报：自2024年3月以来，钱某、王某同王某某（现在逃）雇佣工人在郸城县某街道一处民房内，以价格低廉的大豆油为主要原料，非法添加食品香精、色素勾兑调配，伪装成口感、色泽与纯正小磨香油相似的“假香油”，在电商平台开设店铺，对外宣传为“农家自制小磨香油”“纯正芝麻香油”销售。经专业技术机构检测，其生产销售的四种香油硬脂酸、油酸、亚油酸项目不符合标准要求，为不合格产品；经鉴定，钱某、王某同王某某销售不合格香油价值2392382.12元，现场查获未销售的假香油成品价值42261元。郸城县人民检察院以生产、销售伪劣产品罪对钱某、王某提起公诉。",
+  "harm": "销售不合格香油价值239万余元",
+  "outcome": "郸城县人民法院以生产、销售伪劣产品罪判处钱某有期徒刑十三年、并处罚金人民币122万元；王某有期徒刑十二年、并处罚金人民币122万元，没收违法所得",
+  "sources": [
+   {
+    "title": "河南省郸城县人民法院：自制售卖“假香油” “发财梦”变“铁窗泪”",
+    "url": "https://hndcfy.hncourt.gov.cn/public/detail.php?id=2031"
+   }
+  ],
+  "source_count": 1,
+  "anchor": "ev-2026-dancheng-fake-sesame-oil",
+  "url": "https://food404.eu.cc/#ev-2026-dancheng-fake-sesame-oil",
+  "page": "https://food404.eu.cc/e/2026-dancheng-fake-sesame-oil.html"
  },
  {
   "id": "2026-gedian-2-procurement",
