@@ -108,7 +108,7 @@ footer{color:var(--mut);font-size:12.5px;padding:30px 0 40px;border-top:1px soli
 <header><div class="wrap">
 <h1><img src="logo.svg" alt="" width="44" height="44">食安<b>404</b></h1>
 <p>中国大陆食品与药品安全事件清单：从 2008 年三鹿三聚氰胺奶粉开始，一条一条记下来，另设校园食品安全、疫苗安全与药品安全三档。每条附公开来源，新闻每日自动更新。</p>
-<div class="stats" id="stats"><div title="四档原始合计 422 条，7 起跨档重复事件只计一次"><strong>415</strong>全部事件（去重）</div><div><strong>150</strong>食品事件</div><div><strong>108</strong>校园事件</div><div><strong>51</strong>疫苗事件</div><div><strong>113</strong>药品事件</div><div><strong>424</strong>条新闻</div><div class="stats-note">注：四档原始条目共 422 条，7 起跨档重复事件（毒胶囊、榆林学生奶、上海中芯、成都七中、鼠头鸭脖、天水铅中毒、绿捷虾仁）在「全部」统计中只计一次。</div></div>
+<div class="stats" id="stats"><div title="四档原始合计 422 条，7 起跨档重复事件只计一次"><strong>415</strong>全部事件（去重）</div><div><strong>150</strong>食品事件</div><div><strong>108</strong>校园事件</div><div><strong>51</strong>疫苗事件</div><div><strong>113</strong>药品事件</div><div><strong>423</strong>条新闻</div><div class="stats-note">注：四档原始条目共 422 条，7 起跨档重复事件（毒胶囊、榆林学生奶、上海中芯、成都七中、鼠头鸭脖、天水铅中毒、绿捷虾仁）在「全部」统计中只计一次。</div></div>
 </div></header>
 <main class="wrap">
 <nav class="tabs">
@@ -121,7 +121,7 @@ footer{color:var(--mut);font-size:12.5px;padding:30px 0 40px;border-top:1px soli
 </nav>
 <div id="prerender" class="prerender" aria-label="事件目录摘要（静态预渲染）">
 <p class="pre-lead">食安404 收录中国大陆食品、校园食品、疫苗与药品安全事件 <b>415</b> 起（跨档去重后；四档原始合计 422 条），每条均附公开来源；另附统计图表与每日自动抓取的新闻。</p>
-<ul class="pre-stats"><li><b>415</b>全部事件（去重）</li><li><b>150</b>食品事件</li><li><b>108</b>校园事件</li><li><b>51</b>疫苗事件</li><li><b>113</b>药品事件</li><li><b>424</b>条新闻（自动抓取）</li></ul>
+<ul class="pre-stats"><li><b>415</b>全部事件（去重）</li><li><b>150</b>食品事件</li><li><b>108</b>校园事件</li><li><b>51</b>疫苗事件</li><li><b>113</b>药品事件</li><li><b>423</b>条新闻（自动抓取）</li></ul>
 <section><h2>分类统计</h2>
 <p><b>食品事件（150）</b>：乳制品 34 · 肉类 20 · 食用油 18 · 蛋类 13 · 其他 13 · 添加剂 8 · 餐饮连锁 8 · 过期变质 7 · 水产 7 · 粮油 6 · 农药兽药 5 · 饮料 3 · 调味品 3 · 重金属 2 · 预制菜 2 · 蔬菜 1</p>
 <p><b>校园食安（108）</b>：食物中毒 39 · 食堂卫生 24 · 营养餐 19 · 腐败 12 · 异物 6 · 投毒 5 · 其他 3</p>
@@ -230,7 +230,7 @@ const prov=r=>{r=r||'';if(/全国|多地|多省/.test(r))return '全国/多地';
 const COL=['#c8231e','#e8742b','#f2b33d','#6a9e3f','#2f8f8a','#3d6fb6','#7a4fa8','#b5487c','#8c6d4f','#5d554b','#a3a09b','#d98c8c','#9bbfd9','#c4b17a'];
 const SETS={food:{file:'incidents.json',news:'news.json',name:'食品'},campus:{file:'campus.json',news:'campus-news.json',name:'校园'},vaccine:{file:'vaccine.json',news:'vaccine-news.json',name:'疫苗'},drug:{file:'drug.json',news:'drug-news.json',name:'药品'}};
 const DATA={},NEWS={};let view='food',sub='hist',ntag='',nshow=60,cset='all';
-const VER='202612310917';
+const VER='202612310928';
 const load=f=>fetch(f+'?v='+VER,{cache:'force-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
 const SHARE_BASE='https://food404.eu.cc/';let IDSETS={},ANCHOR={};
 const DUPNOTE='毒胶囊、榆林学生奶、上海中芯、成都七中、鼠头鸭脖、天水铅中毒、绿捷虾仁';
