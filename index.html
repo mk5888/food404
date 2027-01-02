@@ -230,7 +230,7 @@ const prov=r=>{r=r||'';if(/全国|多地|多省/.test(r))return '全国/多地';
 const COL=['#c8231e','#e8742b','#f2b33d','#6a9e3f','#2f8f8a','#3d6fb6','#7a4fa8','#b5487c','#8c6d4f','#5d554b','#a3a09b','#d98c8c','#9bbfd9','#c4b17a'];
 const SETS={food:{file:'incidents.json',news:'news.json',name:'食品'},campus:{file:'campus.json',news:'campus-news.json',name:'校园'},vaccine:{file:'vaccine.json',news:'vaccine-news.json',name:'疫苗'},drug:{file:'drug.json',news:'drug-news.json',name:'药品'}};
 const DATA={},NEWS={};let view='food',sub='hist',ntag='',nshow=60,cset='all';
-const VER='202701020911';
+const VER='202701021713';
 const load=f=>fetch(f+'?v='+VER,{cache:'force-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
 const SHARE_BASE='https://food404.eu.cc/';let IDSETS={},ANCHOR={};
 const DUPNOTE='毒胶囊、榆林学生奶、上海中芯、成都七中、鼠头鸭脖、天水铅中毒、绿捷虾仁';
